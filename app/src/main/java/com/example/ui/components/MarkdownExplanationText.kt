@@ -21,18 +21,23 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.ui.theme.JetBrainsMonoFontFamily
 
 private sealed interface MdBlock {
     data class Heading(val level: Int, val text: String) : MdBlock
     data class Bullet(val text: String) : MdBlock
     data class Numbered(val number: String, val text: String) : MdBlock
+    data class Quote(val text: String) : MdBlock
     data class Paragraph(val text: String) : MdBlock
     data object Rule : MdBlock
 }
@@ -40,32 +45,42 @@ private sealed interface MdBlock {
 @Composable
 fun MarkdownExplanationText(
     markdown: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    fontScale: Float = 1f,
+    inkColor: Color = MaterialTheme.colorScheme.onSurface
 ) {
     val blocks = remember(markdown) { parseMarkdownBlocks(markdown) }
+    val bodySize = (16.5f * fontScale).sp
+    val bodyLineHeight = (27f * fontScale).sp
+    val codeBg = inkColor.copy(alpha = 0.08f)
 
     Column(
         modifier = modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         blocks.forEachIndexed { index, block ->
             when (block) {
                 is MdBlock.Heading -> {
-                    if (index > 0) Spacer(modifier = Modifier.height(6.dp))
-                    val style = when (block.level) {
-                        1 -> MaterialTheme.typography.headlineSmall
-                        2 -> MaterialTheme.typography.titleLarge
-                        else -> MaterialTheme.typography.titleMedium
+                    if (index > 0) Spacer(modifier = Modifier.height(8.dp))
+                    val sizeSp = when (block.level) {
+                        1 -> (24f * fontScale).sp
+                        2 -> (20.5f * fontScale).sp
+                        else -> (17.5f * fontScale).sp
                     }
-                    val color = if (block.level <= 2) {
+                    val headingColor = if (block.level <= 2) {
                         MaterialTheme.colorScheme.primary
                     } else {
-                        MaterialTheme.colorScheme.onSurface
+                        inkColor
                     }
                     Text(
-                        text = parseInlineStyles(block.text),
-                        style = style,
-                        color = color
+                        text = parseInlineStyles(block.text, codeBg),
+                        style = MaterialTheme.typography.titleLarge.copy(
+                            fontFamily = if (block.level <= 2) FontFamily.Serif else FontFamily.Default,
+                            fontSize = sizeSp,
+                            lineHeight = (sizeSp.value * 1.32f).sp,
+                            fontWeight = if (block.level <= 2) FontWeight.Normal else FontWeight.SemiBold
+                        ),
+                        color = headingColor
                     )
                 }
 
@@ -78,16 +93,19 @@ fun MarkdownExplanationText(
                     ) {
                         Box(
                             modifier = Modifier
-                                .padding(top = 9.dp)
+                                .padding(top = (10f * fontScale).dp)
                                 .size(6.dp)
                                 .clip(CircleShape)
                                 .background(MaterialTheme.colorScheme.secondary)
                         )
-                        Spacer(modifier = Modifier.width(12.dp))
+                        Spacer(modifier = Modifier.width(14.dp))
                         Text(
-                            text = parseInlineStyles(block.text),
-                            style = MaterialTheme.typography.bodyLarge,
-                            color = MaterialTheme.colorScheme.onSurface,
+                            text = parseInlineStyles(block.text, codeBg),
+                            style = MaterialTheme.typography.bodyLarge.copy(
+                                fontSize = bodySize,
+                                lineHeight = bodyLineHeight
+                            ),
+                            color = inkColor,
                             modifier = Modifier.weight(1f)
                         )
                     }
@@ -102,23 +120,60 @@ fun MarkdownExplanationText(
                     ) {
                         Box(
                             modifier = Modifier
-                                .padding(top = 2.dp)
-                                .clip(RoundedCornerShape(6.dp))
-                                .background(MaterialTheme.colorScheme.secondaryContainer)
-                                .padding(horizontal = 6.dp, vertical = 2.dp),
+                                .padding(top = 3.dp)
+                                .size(24.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.secondaryContainer),
                             contentAlignment = Alignment.Center
                         ) {
                             Text(
                                 text = block.number,
-                                style = MaterialTheme.typography.labelMedium,
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontFamily = FontFamily.Serif,
+                                    fontWeight = FontWeight.SemiBold
+                                ),
                                 color = MaterialTheme.colorScheme.onSecondaryContainer
                             )
                         }
-                        Spacer(modifier = Modifier.width(10.dp))
+                        Spacer(modifier = Modifier.width(12.dp))
                         Text(
-                            text = parseInlineStyles(block.text),
-                            style = MaterialTheme.typography.bodyLarge,
-                            color = MaterialTheme.colorScheme.onSurface,
+                            text = parseInlineStyles(block.text, codeBg),
+                            style = MaterialTheme.typography.bodyLarge.copy(
+                                fontSize = bodySize,
+                                lineHeight = bodyLineHeight
+                            ),
+                            color = inkColor,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                }
+
+                is MdBlock.Quote -> {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.35f))
+                            .padding(14.dp),
+                        verticalAlignment = Alignment.Top
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .width(3.dp)
+                                .height(22.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.secondary)
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(
+                            text = parseInlineStyles(block.text, codeBg),
+                            style = MaterialTheme.typography.bodyLarge.copy(
+                                fontFamily = FontFamily.Serif,
+                                fontStyle = FontStyle.Italic,
+                                fontSize = bodySize,
+                                lineHeight = bodyLineHeight
+                            ),
+                            color = inkColor.copy(alpha = 0.9f),
                             modifier = Modifier.weight(1f)
                         )
                     }
@@ -126,16 +181,19 @@ fun MarkdownExplanationText(
 
                 is MdBlock.Paragraph -> {
                     Text(
-                        text = parseInlineStyles(block.text),
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = MaterialTheme.colorScheme.onSurface
+                        text = parseInlineStyles(block.text, codeBg),
+                        style = MaterialTheme.typography.bodyLarge.copy(
+                            fontSize = bodySize,
+                            lineHeight = bodyLineHeight
+                        ),
+                        color = inkColor
                     )
                 }
 
                 MdBlock.Rule -> {
                     HorizontalDivider(
-                        modifier = Modifier.padding(vertical = 6.dp),
-                        color = MaterialTheme.colorScheme.outlineVariant
+                        modifier = Modifier.padding(vertical = 8.dp),
+                        color = inkColor.copy(alpha = 0.14f)
                     )
                 }
             }
@@ -177,6 +235,10 @@ private fun parseMarkdownBlocks(raw: String): List<MdBlock> {
                 flushParagraph()
                 result.add(MdBlock.Heading(1, trimmed.removePrefix("# ").trim()))
             }
+            trimmed.startsWith("> ") -> {
+                flushParagraph()
+                result.add(MdBlock.Quote(trimmed.removePrefix("> ").trim()))
+            }
             trimmed.startsWith("- ") || trimmed.startsWith("* ") || trimmed.startsWith("• ") -> {
                 flushParagraph()
                 result.add(MdBlock.Bullet(trimmed.drop(2).trim()))
@@ -193,7 +255,7 @@ private fun parseMarkdownBlocks(raw: String): List<MdBlock> {
     return result
 }
 
-private fun parseInlineStyles(text: String): AnnotatedString = buildAnnotatedString {
+private fun parseInlineStyles(text: String, codeBg: Color): AnnotatedString = buildAnnotatedString {
     var i = 0
     while (i < text.length) {
         when {
@@ -224,8 +286,14 @@ private fun parseInlineStyles(text: String): AnnotatedString = buildAnnotatedStr
             text[i] == '`' -> {
                 val end = text.indexOf('`', i + 1)
                 if (end != -1) {
-                    withStyle(SpanStyle(fontWeight = FontWeight.Medium)) {
-                        append(text.substring(i + 1, end))
+                    withStyle(
+                        SpanStyle(
+                            fontFamily = JetBrainsMonoFontFamily,
+                            fontWeight = FontWeight.Medium,
+                            background = codeBg
+                        )
+                    ) {
+                        append(" ${text.substring(i + 1, end)} ")
                     }
                     i = end + 1
                 } else {

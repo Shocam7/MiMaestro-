@@ -12,15 +12,15 @@ import androidx.compose.ui.unit.dp
 
 private val LightColorScheme = lightColorScheme(
     primary = OxfordNavy,
-    onPrimary = Color.White,
+    onPrimary = Color(0xFFFDFBF7),
     primaryContainer = OxfordNavyContainer,
     onPrimaryContainer = OnOxfordNavyContainer,
     secondary = BurnishedGold,
-    onSecondary = Color.White,
+    onSecondary = Color(0xFFFDFBF7),
     secondaryContainer = BurnishedGoldContainer,
     onSecondaryContainer = OnBurnishedGoldContainer,
     tertiary = EmeraldSage,
-    onTertiary = Color.White,
+    onTertiary = Color(0xFFFDFBF7),
     tertiaryContainer = EmeraldSageContainer,
     onTertiaryContainer = OnEmeraldSageContainer,
     background = ParchmentBg,
@@ -29,7 +29,7 @@ private val LightColorScheme = lightColorScheme(
     onSurface = InkPrimary,
     surfaceVariant = ParchmentSurfaceLow,
     onSurfaceVariant = InkSecondary,
-    surfaceContainerLowest = Color.White,
+    surfaceContainerLowest = Color(0xFFFFFDF9),
     surfaceContainerLow = ParchmentSurfaceLow,
     surfaceContainer = ParchmentSurface,
     surfaceContainerHigh = ParchmentSurfaceHigh,
@@ -43,16 +43,16 @@ private val LightColorScheme = lightColorScheme(
 )
 
 private val DarkColorScheme = darkColorScheme(
-    primary = SoftGold,
-    onPrimary = Color(0xFF1F1600),
-    primaryContainer = SoftGoldContainer,
-    onPrimaryContainer = OnSoftGoldContainer,
-    secondary = SkyLedger,
-    onSecondary = Color(0xFF0E1B33),
-    secondaryContainer = SkyLedgerContainer,
-    onSecondaryContainer = OnSkyLedgerContainer,
+    primary = SkyLedger,
+    onPrimary = Color(0xFF0E261E),
+    primaryContainer = SkyLedgerContainer,
+    onPrimaryContainer = OnSkyLedgerContainer,
+    secondary = SoftGold,
+    onSecondary = Color(0xFF3A1A10),
+    secondaryContainer = SoftGoldContainer,
+    onSecondaryContainer = OnSoftGoldContainer,
     tertiary = SoftSage,
-    onTertiary = Color(0xFF00241A),
+    onTertiary = Color(0xFF0A2920),
     tertiaryContainer = SoftSageContainer,
     onTertiaryContainer = OnSoftSageContainer,
     background = MidnightBg,
@@ -61,7 +61,7 @@ private val DarkColorScheme = darkColorScheme(
     onSurface = ParchmentInkDark,
     surfaceVariant = MidnightSurfaceLow,
     onSurfaceVariant = SlateInkDark,
-    surfaceContainerLowest = Color(0xFF0B0F16),
+    surfaceContainerLowest = Color(0xFF0E1210),
     surfaceContainerLow = MidnightSurfaceLow,
     surfaceContainer = MidnightSurface,
     surfaceContainerHigh = MidnightSurfaceHigh,
@@ -69,17 +69,17 @@ private val DarkColorScheme = darkColorScheme(
     outline = HairlineDark,
     outlineVariant = HairlineSubtleDark,
     error = ErrorDark,
-    onError = Color(0xFF410E0B),
+    onError = Color(0xFF451410),
     errorContainer = ErrorContainerDark,
     onErrorContainer = OnErrorContainerDark
 )
 
 val MaestroShapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(22.dp),
-    extraLarge = RoundedCornerShape(28.dp)
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(14.dp),
+    medium = RoundedCornerShape(20.dp),
+    large = RoundedCornerShape(26.dp),
+    extraLarge = RoundedCornerShape(30.dp)
 )
 
 @Composable

@@ -5,6 +5,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -39,8 +40,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.SuggestionChip
-import androidx.compose.material3.SuggestionChipDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -52,10 +51,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -128,10 +130,10 @@ fun PromptSettingsScreen(
                 .fillMaxSize()
                 .widthIn(max = 840.dp)
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+                .padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 128.dp),
+            verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            // Editorial Header
+            // Atelier Header
             Column(
                 modifier = Modifier.fillMaxWidth(),
                 verticalArrangement = Arrangement.spacedBy(6.dp)
@@ -143,20 +145,25 @@ fun PromptSettingsScreen(
                 ) {
                     Text(
                         text = stringResource(R.string.nav_prompt),
-                        style = MaterialTheme.typography.displaySmall,
+                        style = MaterialTheme.typography.displaySmall.copy(
+                            fontFamily = FontFamily.Serif,
+                            fontWeight = FontWeight.Normal,
+                            letterSpacing = (-0.5).sp
+                        ),
                         color = MaterialTheme.colorScheme.onBackground
                     )
 
                     Surface(
                         shape = RoundedCornerShape(50),
                         color = if (savedSettings.isDefault) {
-                            MaterialTheme.colorScheme.surfaceContainerHigh
+                            MaterialTheme.colorScheme.surfaceContainerLow
                         } else {
                             MaterialTheme.colorScheme.tertiaryContainer
-                        }
+                        },
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
                     ) {
                         Row(
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(5.dp)
                         ) {
@@ -201,7 +208,7 @@ fun PromptSettingsScreen(
             ) {
                 statusBanner?.let { message ->
                     Surface(
-                        shape = RoundedCornerShape(14.dp),
+                        shape = RoundedCornerShape(18.dp),
                         color = if (isErrorBanner) {
                             MaterialTheme.colorScheme.errorContainer
                         } else {
@@ -212,9 +219,9 @@ fun PromptSettingsScreen(
                             .testTag("prompt_status_banner")
                     ) {
                         Row(
-                            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
                             verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
                             Icon(
                                 imageVector = if (isErrorBanner) Icons.Outlined.Info else Icons.Rounded.CheckCircle,
@@ -240,15 +247,15 @@ fun PromptSettingsScreen(
                 }
             }
 
-            // System Instruction Card
+            // 1. Teaching Voice (System Instruction)
             Surface(
-                shape = RoundedCornerShape(20.dp),
+                shape = RoundedCornerShape(24.dp),
                 color = MaterialTheme.colorScheme.surface,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(
-                    modifier = Modifier.padding(16.dp),
+                    modifier = Modifier.padding(20.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     Row(
@@ -258,7 +265,9 @@ fun PromptSettingsScreen(
                     ) {
                         Text(
                             text = stringResource(R.string.prompt_system_label),
-                            style = MaterialTheme.typography.titleMedium,
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontFamily = FontFamily.Serif
+                            ),
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
@@ -269,7 +278,7 @@ fun PromptSettingsScreen(
                     }
 
                     Text(
-                        text = "Sets the AI persona, tone, depth, and output format across all concept explanations.",
+                        text = "Shapes the teacher’s voice, depth, analogies, and reading rhythm across every explanation.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -285,12 +294,12 @@ fun PromptSettingsScreen(
                         },
                         minLines = 4,
                         maxLines = 12,
-                        shape = RoundedCornerShape(14.dp),
+                        shape = RoundedCornerShape(16.dp),
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLow,
                             unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLow,
                             focusedBorderColor = MaterialTheme.colorScheme.primary,
-                            unfocusedBorderColor = MaterialTheme.colorScheme.outline
+                            unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant
                         ),
                         modifier = Modifier
                             .fillMaxWidth()
@@ -299,16 +308,16 @@ fun PromptSettingsScreen(
                 }
             }
 
-            // Concept Prompt Template Card
+            // 2. Prompt Template Card with Tactile Clay Tokens
             Surface(
-                shape = RoundedCornerShape(20.dp),
+                shape = RoundedCornerShape(24.dp),
                 color = MaterialTheme.colorScheme.surface,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(
-                    modifier = Modifier.padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                    modifier = Modifier.padding(20.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -317,7 +326,9 @@ fun PromptSettingsScreen(
                     ) {
                         Text(
                             text = stringResource(R.string.prompt_template_label),
-                            style = MaterialTheme.typography.titleMedium,
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontFamily = FontFamily.Serif
+                            ),
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
@@ -328,12 +339,11 @@ fun PromptSettingsScreen(
                     }
 
                     Text(
-                        text = "Tap a placeholder below to insert it at the cursor.",
+                        text = "Tap any token below to insert it directly at your cursor.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
 
-                    // Insertable placeholder chips
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -341,26 +351,32 @@ fun PromptSettingsScreen(
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         PromptConfig.PLACEHOLDERS.forEach { placeholder ->
-                            SuggestionChip(
-                                onClick = {
-                                    templateValue = insertAtCursor(templateValue, placeholder.token)
-                                },
-                                label = {
+                            Surface(
+                                shape = RoundedCornerShape(50),
+                                color = MaterialTheme.colorScheme.secondaryContainer,
+                                modifier = Modifier
+                                    .heightIn(min = 44.dp)
+                                    .clip(RoundedCornerShape(50))
+                                    .clickable {
+                                        templateValue = insertAtCursor(templateValue, placeholder.token)
+                                    }
+                                    .testTag(
+                                        "placeholder_chip_${placeholder.label.lowercase().replace(" ", "_")}"
+                                    )
+                            ) {
+                                Box(
+                                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+                                    contentAlignment = Alignment.Center
+                                ) {
                                     Text(
                                         text = placeholder.token,
-                                        style = MaterialTheme.typography.labelSmall
+                                        style = MaterialTheme.typography.labelSmall.copy(
+                                            fontFamily = JetBrainsMonoFontFamily
+                                        ),
+                                        color = MaterialTheme.colorScheme.onSecondaryContainer
                                     )
-                                },
-                                shape = RoundedCornerShape(10.dp),
-                                colors = SuggestionChipDefaults.suggestionChipColors(
-                                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                                    labelColor = MaterialTheme.colorScheme.onSecondaryContainer
-                                ),
-                                border = null,
-                                modifier = Modifier
-                                    .heightIn(min = 48.dp)
-                                    .testTag("placeholder_chip_${placeholder.label.lowercase().replace(" ", "_")}")
-                            )
+                                }
+                            }
                         }
                     }
 
@@ -370,9 +386,7 @@ fun PromptSettingsScreen(
                         isError = !isTemplateValid,
                         supportingText = if (!isTemplateValid) {
                             { Text("Prompt template cannot be empty.") }
-                        } else {
-                            null
-                        },
+                        } else null,
                         textStyle = TextStyle(
                             fontFamily = JetBrainsMonoFontFamily,
                             fontSize = 13.sp,
@@ -381,12 +395,12 @@ fun PromptSettingsScreen(
                         ),
                         minLines = 5,
                         maxLines = 14,
-                        shape = RoundedCornerShape(14.dp),
+                        shape = RoundedCornerShape(16.dp),
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLow,
                             unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLow,
                             focusedBorderColor = MaterialTheme.colorScheme.primary,
-                            unfocusedBorderColor = MaterialTheme.colorScheme.outline
+                            unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant
                         ),
                         modifier = Modifier
                             .fillMaxWidth()
@@ -395,20 +409,20 @@ fun PromptSettingsScreen(
                 }
             }
 
-            // Live Rendered Preview Card
+            // 3. Live Paper Proof Preview
             Surface(
-                shape = RoundedCornerShape(20.dp),
+                shape = RoundedCornerShape(24.dp),
                 color = MaterialTheme.colorScheme.surfaceContainerLow,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(
-                    modifier = Modifier.padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                    modifier = Modifier.padding(20.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     Text(
                         text = stringResource(R.string.prompt_preview_label).uppercase(),
-                        style = MaterialTheme.typography.labelMedium,
+                        style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 1.4.sp),
                         color = MaterialTheme.colorScheme.secondary
                     )
                     Text(
@@ -422,9 +436,9 @@ fun PromptSettingsScreen(
                             .fillMaxWidth()
                             .background(
                                 color = MaterialTheme.colorScheme.surface,
-                                shape = RoundedCornerShape(12.dp)
+                                shape = RoundedCornerShape(14.dp)
                             )
-                            .padding(12.dp)
+                            .padding(14.dp)
                     ) {
                         Text(
                             text = renderedPreview.ifBlank { "(Empty prompt)" },
@@ -439,15 +453,15 @@ fun PromptSettingsScreen(
                 }
             }
 
-            // Info Note
+            // Gentle Note
             Surface(
-                shape = RoundedCornerShape(14.dp),
-                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f),
+                shape = RoundedCornerShape(18.dp),
+                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Row(
-                    modifier = Modifier.padding(14.dp),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    modifier = Modifier.padding(16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
                     verticalAlignment = Alignment.Top
                 ) {
                     Icon(
@@ -459,23 +473,23 @@ fun PromptSettingsScreen(
                             .size(18.dp)
                     )
                     Text(
-                        text = "New concepts use your saved prompt immediately. Already cached explanations stay offline until you tap Regenerate inside that concept.",
+                        text = "New concepts adopt your saved prompt immediately. Already kept offline readings stay untouched until you tap Regenerate inside a concept.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                 }
             }
 
-            // Primary Action Row
+            // Primary Actions
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 OutlinedButton(
                     onClick = { showResetConfirm = true },
                     enabled = !isSaving && (!savedSettings.isDefault || isDirty),
-                    shape = RoundedCornerShape(12.dp),
+                    shape = RoundedCornerShape(50),
                     border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
                     modifier = Modifier
                         .heightIn(min = 48.dp)
@@ -511,7 +525,7 @@ fun PromptSettingsScreen(
                         }
                     },
                     enabled = isDirty && isTemplateValid && !isSaving,
-                    shape = RoundedCornerShape(12.dp),
+                    shape = RoundedCornerShape(50),
                     colors = ButtonDefaults.buttonColors(
                         containerColor = MaterialTheme.colorScheme.primary,
                         contentColor = MaterialTheme.colorScheme.onPrimary
@@ -555,18 +569,20 @@ fun PromptSettingsScreen(
                     }
                 }
             }
-
-            Spacer(modifier = Modifier.height(24.dp))
         }
     }
 
     if (showResetConfirm) {
         AlertDialog(
             onDismissRequest = { showResetConfirm = false },
+            shape = RoundedCornerShape(26.dp),
+            containerColor = MaterialTheme.colorScheme.surface,
             title = {
                 Text(
                     text = "Reset prompt to default?",
-                    style = MaterialTheme.typography.headlineSmall
+                    style = MaterialTheme.typography.headlineSmall.copy(
+                        fontFamily = FontFamily.Serif
+                    )
                 )
             },
             text = {
@@ -597,6 +613,7 @@ fun PromptSettingsScreen(
                             }
                         }
                     },
+                    shape = RoundedCornerShape(50),
                     modifier = Modifier.testTag("prompt_confirm_reset_button")
                 ) {
                     Text("Reset")

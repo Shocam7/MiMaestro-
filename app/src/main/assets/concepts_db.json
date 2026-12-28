@@ -1,0 +1,3334 @@
+[
+  {
+    "id": "S00-T01-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Nature & Functions of Money",
+    "concept": "Barter system and double coincidence of wants"
+  },
+  {
+    "id": "S00-T01-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Nature & Functions of Money",
+    "concept": "medium of exchange, unit of account, store of value, standard of deferred payment"
+  },
+  {
+    "id": "S00-T01-C03",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Nature & Functions of Money",
+    "concept": "commodity vs. representative vs. fiat vs. fiduciary money"
+  },
+  {
+    "id": "S00-T01-C04",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Nature & Functions of Money",
+    "concept": "legal tender vs. non-legal tender"
+  },
+  {
+    "id": "S00-T02-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Quantitative Shorthand",
+    "concept": "Percentage points vs. basis points (100 bps = 1 percentage point)"
+  },
+  {
+    "id": "S00-T02-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Quantitative Shorthand",
+    "concept": "absolute change vs. percentage change vs. Year-on-Year (YoY) vs. Quarter-on-Quarter (QoQ) vs. Month-on-Month (MoM)"
+  },
+  {
+    "id": "S00-T02-C03",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Quantitative Shorthand",
+    "concept": "base effect"
+  },
+  {
+    "id": "S00-T02-C04",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Quantitative Shorthand",
+    "concept": "compounding vs. annualised growth (CAGR)"
+  },
+  {
+    "id": "S00-T03-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "Simple vs. compound interest"
+  },
+  {
+    "id": "S00-T03-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "compounding frequency"
+  },
+  {
+    "id": "S00-T03-C03",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "Present Value (PV) vs. Future Value (FV)"
+  },
+  {
+    "id": "S00-T03-C04",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "discounting and discount rate"
+  },
+  {
+    "id": "S00-T03-C05",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "opportunity cost"
+  },
+  {
+    "id": "S00-T03-C06",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Time Value of Money (TVM)",
+    "concept": "rule of 72"
+  },
+  {
+    "id": "S00-T04-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Real vs. Nominal Thinking",
+    "concept": "Nominal value vs. inflation-adjusted real value"
+  },
+  {
+    "id": "S00-T04-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Real vs. Nominal Thinking",
+    "concept": "Fisher Equation intuition (real interest rate ≈ nominal rate − inflation rate)"
+  },
+  {
+    "id": "S00-T05-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Economic Distinctions",
+    "concept": "Stock variables (wealth, debt, forex reserves, balance sheet) vs. flow variables (income, deficit, GDP, cash flow)"
+  },
+  {
+    "id": "S00-T05-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Economic Distinctions",
+    "concept": "microeconomics vs. macroeconomics"
+  },
+  {
+    "id": "S00-T05-C03",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Economic Distinctions",
+    "concept": "liquidity (speed of conversion to cash without loss) vs. solvency (positive net worth / assets exceeding liabilities)"
+  },
+  {
+    "id": "S00-T05-C04",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Economic Distinctions",
+    "concept": "leverage (using borrowed funds to amplify gains and losses)"
+  },
+  {
+    "id": "S00-T06-C01",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "Default/credit risk"
+  },
+  {
+    "id": "S00-T06-C02",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "interest-rate risk"
+  },
+  {
+    "id": "S00-T06-C03",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "inflation/purchasing-power risk"
+  },
+  {
+    "id": "S00-T06-C04",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "liquidity risk"
+  },
+  {
+    "id": "S00-T06-C05",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "market/price risk"
+  },
+  {
+    "id": "S00-T06-C06",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "currency/FX risk"
+  },
+  {
+    "id": "S00-T06-C07",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "operational and cyber risk"
+  },
+  {
+    "id": "S00-T06-C08",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "counterparty risk"
+  },
+  {
+    "id": "S00-T06-C09",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "systemic risk and contagion"
+  },
+  {
+    "id": "S00-T06-C10",
+    "stage": 0,
+    "stage_title": "First Principles — Money, Time & Risk",
+    "topic": "Core Risk Taxonomy",
+    "concept": "information asymmetry, adverse selection, and moral hazard"
+  },
+  {
+    "id": "S01-T01-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Bookkeeping Core",
+    "concept": "Accounting equation (Assets = Liabilities + Equity)"
+  },
+  {
+    "id": "S01-T01-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Bookkeeping Core",
+    "concept": "double-entry intuition (debit/credit as dual balance-sheet impacts)"
+  },
+  {
+    "id": "S01-T01-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Bookkeeping Core",
+    "concept": "cash-basis vs. accrual-basis accounting"
+  },
+  {
+    "id": "S01-T01-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Bookkeeping Core",
+    "concept": "historical cost vs. mark-to-market (fair value) accounting"
+  },
+  {
+    "id": "S01-T01-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Bookkeeping Core",
+    "concept": "financial year vs. calendar year vs. tax year"
+  },
+  {
+    "id": "S01-T02-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "Current vs. non-current assets"
+  },
+  {
+    "id": "S01-T02-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "tangible vs. intangible assets and goodwill"
+  },
+  {
+    "id": "S01-T02-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "depreciation (physical wear) vs. amortisation (intangibles) vs. impairment"
+  },
+  {
+    "id": "S01-T02-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "working capital (Current Assets - Current Liabilities)"
+  },
+  {
+    "id": "S01-T02-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "current vs. long-term liabilities"
+  },
+  {
+    "id": "S01-T02-C06",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "shareholders' equity (share capital, reserves and surplus, retained earnings)"
+  },
+  {
+    "id": "S01-T02-C07",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Balance Sheet (Stock Snapshot)",
+    "concept": "net worth and net owned fund (NOF)"
+  },
+  {
+    "id": "S01-T03-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "Revenue/turnover (top line)"
+  },
+  {
+    "id": "S01-T03-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "Cost of Goods Sold (COGS) and gross profit"
+  },
+  {
+    "id": "S01-T03-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "operating expenses (OpEx)"
+  },
+  {
+    "id": "S01-T03-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortisation)"
+  },
+  {
+    "id": "S01-T03-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "EBIT/operating profit"
+  },
+  {
+    "id": "S01-T03-C06",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "EBT"
+  },
+  {
+    "id": "S01-T03-C07",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "net profit (bottom line)"
+  },
+  {
+    "id": "S01-T03-C08",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "Earnings Per Share (EPS)"
+  },
+  {
+    "id": "S01-T03-C09",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Income Statement / Profit & Loss (Flow)",
+    "concept": "margins (gross, operating, net)"
+  },
+  {
+    "id": "S01-T04-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Cash Flow Statement (Flow)",
+    "concept": "Cash Flow from Operations (CFO), Investing (CFI), and Financing (CFF)"
+  },
+  {
+    "id": "S01-T04-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Cash Flow Statement (Flow)",
+    "concept": "free cash flow"
+  },
+  {
+    "id": "S01-T04-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Cash Flow Statement (Flow)",
+    "concept": "why a profitable firm can still go bankrupt"
+  },
+  {
+    "id": "S01-T05-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Value Concepts",
+    "concept": "Face/par value vs. book value vs. market value vs. intrinsic value"
+  },
+  {
+    "id": "S01-T05-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Value Concepts",
+    "concept": "market capitalisation"
+  },
+  {
+    "id": "S01-T05-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Value Concepts",
+    "concept": "enterprise value"
+  },
+  {
+    "id": "S01-T05-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Value Concepts",
+    "concept": "free float"
+  },
+  {
+    "id": "S01-T06-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "Equity vs. debt financing"
+  },
+  {
+    "id": "S01-T06-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "debt-to-equity ratio"
+  },
+  {
+    "id": "S01-T06-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "weighted average cost of capital (WACC)"
+  },
+  {
+    "id": "S01-T06-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "senior vs. subordinated debt"
+  },
+  {
+    "id": "S01-T06-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "secured vs. unsecured debt"
+  },
+  {
+    "id": "S01-T06-C06",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "covenants"
+  },
+  {
+    "id": "S01-T06-C07",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Capital Structure & Debt Anatomy",
+    "concept": "collateral/security charges (fixed, floating, pari-passu)"
+  },
+  {
+    "id": "S01-T07-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "Sole proprietorship, partnership, LLP, private vs. public limited company"
+  },
+  {
+    "id": "S01-T07-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "Section 8 (non-profit) company"
+  },
+  {
+    "id": "S01-T07-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "holding, subsidiary, and associate companies"
+  },
+  {
+    "id": "S01-T07-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "Memorandum of Association (MoA—name, registered office, object, liability, capital clauses) and Articles of Association (AoA)"
+  },
+  {
+    "id": "S01-T07-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "authorised vs. issued vs. subscribed vs. paid-up capital"
+  },
+  {
+    "id": "S01-T07-C06",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "promoters vs. public shareholders"
+  },
+  {
+    "id": "S01-T07-C07",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "voting equity"
+  },
+  {
+    "id": "S01-T07-C08",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "Board of Directors and independent directors"
+  },
+  {
+    "id": "S01-T07-C09",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "Corporate Social Responsibility (CSR) mandate"
+  },
+  {
+    "id": "S01-T07-C10",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Legal Forms & Governance",
+    "concept": "auditor independence and statutory audits"
+  },
+  {
+    "id": "S01-T08-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Financial Health Ratios",
+    "concept": "Current ratio and quick ratio"
+  },
+  {
+    "id": "S01-T08-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Financial Health Ratios",
+    "concept": "Debt-to-Equity"
+  },
+  {
+    "id": "S01-T08-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Financial Health Ratios",
+    "concept": "Interest Coverage Ratio"
+  },
+  {
+    "id": "S01-T08-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Financial Health Ratios",
+    "concept": "Return on Equity (ROE), Return on Assets (ROA), Return on Capital Employed (ROCE)"
+  },
+  {
+    "id": "S01-T08-C05",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Financial Health Ratios",
+    "concept": "Price-to-Earnings (P/E) and Price-to-Book (P/B) ratios"
+  },
+  {
+    "id": "S01-T09-C01",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Events & Startups",
+    "concept": "Mergers & Acquisitions (M&A), demergers, spin-offs"
+  },
+  {
+    "id": "S01-T09-C02",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Events & Startups",
+    "concept": "disinvestment (minority stake sale vs. strategic sale vs. privatisation)"
+  },
+  {
+    "id": "S01-T09-C03",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Events & Startups",
+    "concept": "angel investors, seed/series funding, venture capital (VC), private equity (PE), valuation multiples"
+  },
+  {
+    "id": "S01-T09-C04",
+    "stage": 1,
+    "stage_title": "Accounting, Financial Statements & Corporate Anatomy",
+    "topic": "Corporate Events & Startups",
+    "concept": "unicorn, soonicorn, decacorn, exit"
+  },
+  {
+    "id": "S02-T01-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "Households, firms, government, financial sector, external sector"
+  },
+  {
+    "id": "S02-T01-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "leakages (savings, taxes, imports) vs. injections (investment, government spending, exports)"
+  },
+  {
+    "id": "S02-T01-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "GDP, GNP, NDP, NNP"
+  },
+  {
+    "id": "S02-T01-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "Gross National Income (GNI)"
+  },
+  {
+    "id": "S02-T01-C05",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "Nominal vs. Real GDP"
+  },
+  {
+    "id": "S02-T01-C06",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "GDP Deflator"
+  },
+  {
+    "id": "S02-T01-C07",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "base year revisions"
+  },
+  {
+    "id": "S02-T01-C08",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "factor cost vs. basic prices vs. market prices (taxes minus subsidies)"
+  },
+  {
+    "id": "S02-T01-C09",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "Production (GVA), Income, and Expenditure methods (C + I + G + (X - M))"
+  },
+  {
+    "id": "S02-T01-C10",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Circular Flow & National Income",
+    "concept": "Gross Fixed Capital Formation (GFCF) and Incremental Capital Output Ratio (ICOR)"
+  },
+  {
+    "id": "S02-T02-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Per capita income"
+  },
+  {
+    "id": "S02-T02-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Purchasing Power Parity (PPP) vs. market exchange rate"
+  },
+  {
+    "id": "S02-T02-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "World Bank Atlas Method (smoothing FX swings)"
+  },
+  {
+    "id": "S02-T02-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "economic growth vs. economic development"
+  },
+  {
+    "id": "S02-T02-C05",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Human Development Index (HDI—health, education, income)"
+  },
+  {
+    "id": "S02-T02-C06",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Gini coefficient and Lorenz curve"
+  },
+  {
+    "id": "S02-T02-C07",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "multidimensional poverty"
+  },
+  {
+    "id": "S02-T02-C08",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Sustainable Development Goals (SDGs)"
+  },
+  {
+    "id": "S02-T02-C09",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Global Income & Development Measures",
+    "concept": "Social Progress Index (SPI)"
+  },
+  {
+    "id": "S02-T03-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "Expansion, peak, contraction, recession (including technical recession), depression, trough, recovery"
+  },
+  {
+    "id": "S02-T03-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "potential output vs. actual output and output gap"
+  },
+  {
+    "id": "S02-T03-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "overheating"
+  },
+  {
+    "id": "S02-T03-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "soft landing vs. hard landing"
+  },
+  {
+    "id": "S02-T03-C05",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "Keynesian multiplier"
+  },
+  {
+    "id": "S02-T03-C06",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "Marginal Propensity to Consume (MPC) vs. Save (MPS)"
+  },
+  {
+    "id": "S02-T03-C07",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Business Cycles & Demand",
+    "concept": "paradox of thrift"
+  },
+  {
+    "id": "S02-T04-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "Demand-pull vs. cost-push vs. imported/structural inflation"
+  },
+  {
+    "id": "S02-T04-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "headline vs. core inflation (excluding food and fuel)"
+  },
+  {
+    "id": "S02-T04-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "disinflation vs. deflation vs. reflation vs. stagflation vs. hyperinflation vs. skewflation vs. shrinkflation"
+  },
+  {
+    "id": "S02-T04-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "CPI (Combined, Industrial Workers, Agricultural/Rural Labourers) vs. WPI (goods only, excludes services) vs. PPI vs. GDP Deflator"
+  },
+  {
+    "id": "S02-T04-C05",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "wage-price spiral"
+  },
+  {
+    "id": "S02-T04-C06",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "Phillips curve intuition (inflation–unemployment trade-off)"
+  },
+  {
+    "id": "S02-T04-C07",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Inflation, Deflation & Price Indices",
+    "concept": "Consumer Confidence Survey and inflation expectations"
+  },
+  {
+    "id": "S02-T05-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "Working-age population"
+  },
+  {
+    "id": "S02-T05-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "Labour Force vs. Workforce"
+  },
+  {
+    "id": "S02-T05-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "Labour Force Participation Rate (LFPR), Worker Population Ratio (WPR), Unemployment Rate"
+  },
+  {
+    "id": "S02-T05-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "frictional, structural, cyclical, seasonal, and disguised unemployment"
+  },
+  {
+    "id": "S02-T05-C05",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "formal vs. informal/unincorporated sector"
+  },
+  {
+    "id": "S02-T05-C06",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "gig economy"
+  },
+  {
+    "id": "S02-T05-C07",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Labour & Employment",
+    "concept": "four consolidated Labour Codes (Wages, Industrial Relations, Social Security, Occupational Safety/Health/Working Conditions)"
+  },
+  {
+    "id": "S02-T06-C01",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Household Savings & Sectoral Composition",
+    "concept": "Physical savings (housing/gold) vs. gross financial savings (currency, deposits, shares/debentures, insurance, pension/PF, small savings) vs. net financial savings (gross minus financial liabilities/loans)"
+  },
+  {
+    "id": "S02-T06-C02",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Household Savings & Sectoral Composition",
+    "concept": "primary, secondary, tertiary, quaternary sectors"
+  },
+  {
+    "id": "S02-T06-C03",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Household Savings & Sectoral Composition",
+    "concept": "MSME classification (composite investment and turnover criteria)"
+  },
+  {
+    "id": "S02-T06-C04",
+    "stage": 2,
+    "stage_title": "Macroeconomics — How a National Economy Works",
+    "topic": "Household Savings & Sectoral Composition",
+    "concept": "credit-to-GDP ratio"
+  },
+  {
+    "id": "S03-T01-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Business Model",
+    "concept": "Financial intermediation"
+  },
+  {
+    "id": "S03-T01-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Business Model",
+    "concept": "maturity transformation (borrowing short, lending long), liquidity transformation, credit transformation"
+  },
+  {
+    "id": "S03-T01-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Business Model",
+    "concept": "why banks are inherently fragile (asset–liability mismatch)"
+  },
+  {
+    "id": "S03-T02-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Balance Sheet",
+    "concept": "Liabilities (demand deposits/current accounts, savings deposits, term deposits/FD/RD, borrowings, capital & reserves) vs. Assets (cash in hand & with RBI, balances with banks, investments/G-Secs, loans & advances, fixed assets)"
+  },
+  {
+    "id": "S03-T02-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Balance Sheet",
+    "concept": "off-balance-sheet items (contingent liabilities, guarantees, letters of credit, derivatives)"
+  },
+  {
+    "id": "S03-T03-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Core Bank Balance-Sheet Metrics",
+    "concept": "Demand and Time Liabilities (DTL) vs. Net Demand and Time Liabilities (NDTL)"
+  },
+  {
+    "id": "S03-T03-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Core Bank Balance-Sheet Metrics",
+    "concept": "CASA ratio (low-cost deposits)"
+  },
+  {
+    "id": "S03-T03-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Core Bank Balance-Sheet Metrics",
+    "concept": "Credit-to-Deposit (CD) ratio"
+  },
+  {
+    "id": "S03-T03-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Core Bank Balance-Sheet Metrics",
+    "concept": "interest-bearing vs. non-interest-bearing liabilities"
+  },
+  {
+    "id": "S03-T04-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Money Creation",
+    "concept": "Fractional-reserve banking"
+  },
+  {
+    "id": "S03-T04-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Money Creation",
+    "concept": "credit creation (\"loans create deposits\")"
+  },
+  {
+    "id": "S03-T04-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Money Creation",
+    "concept": "reserve ratio constraint"
+  },
+  {
+    "id": "S03-T04-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Money Creation",
+    "concept": "credit/money multiplier"
+  },
+  {
+    "id": "S03-T05-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "Savings interest calculation (daily product basis)"
+  },
+  {
+    "id": "S03-T05-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "spread"
+  },
+  {
+    "id": "S03-T05-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "Net Interest Income (NII) vs. Net Interest Margin (NIM)"
+  },
+  {
+    "id": "S03-T05-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "non-interest/fee income"
+  },
+  {
+    "id": "S03-T05-C05",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "cost-to-income ratio"
+  },
+  {
+    "id": "S03-T05-C06",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "credit cost"
+  },
+  {
+    "id": "S03-T05-C07",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "ROA/ROE"
+  },
+  {
+    "id": "S03-T05-C08",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Pricing & Profitability",
+    "concept": "lending benchmark evolution (BPLR → Base Rate → MCLR → External Benchmark Lending Rate/EBLR such as repo-linked loans, spread, reset period)"
+  },
+  {
+    "id": "S03-T06-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Credit Products & Security Creation",
+    "concept": "Term loans vs. working capital loans (Cash Credit, Overdraft, Bill Discounting, Packing Credit)"
+  },
+  {
+    "id": "S03-T06-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Credit Products & Security Creation",
+    "concept": "retail vs. corporate vs. agri loans"
+  },
+  {
+    "id": "S03-T06-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Credit Products & Security Creation",
+    "concept": "consortium lending vs. syndicated lending vs. co-lending"
+  },
+  {
+    "id": "S03-T06-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Credit Products & Security Creation",
+    "concept": "bank guarantee vs. letter of credit (LC)"
+  },
+  {
+    "id": "S03-T06-C05",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Credit Products & Security Creation",
+    "concept": "collateral perfection methods—lien, pledge, hypothecation, mortgage, assignment"
+  },
+  {
+    "id": "S03-T07-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "Days Past Due (DPD)"
+  },
+  {
+    "id": "S03-T07-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "Special Mention Accounts (SMA-0: 1–30 days, SMA-1: 31–60, SMA-2: 61–90)"
+  },
+  {
+    "id": "S03-T07-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "Non-Performing Asset (NPA—90-day overdue norm, plus crop-season norms for agriculture)"
+  },
+  {
+    "id": "S03-T07-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "Substandard, Doubtful (D1/D2/D3), and Loss assets"
+  },
+  {
+    "id": "S03-T07-C05",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "Gross NPA (GNPA) vs. Net NPA (NNPA)"
+  },
+  {
+    "id": "S03-T07-C06",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "slippage ratio"
+  },
+  {
+    "id": "S03-T07-C07",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "provisioning and Provision Coverage Ratio (PCR)"
+  },
+  {
+    "id": "S03-T07-C08",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "restructuring/evergreening vs. technical write-off vs. actual write-off vs. loan waiver"
+  },
+  {
+    "id": "S03-T07-C09",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Asset Quality & Bad Loans (NPAs)",
+    "concept": "wilful default"
+  },
+  {
+    "id": "S03-T08-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Forward-Looking Loss Accounting",
+    "concept": "Incurred-loss model vs. Expected Credit Loss (ECL) framework (Stage 1, Stage 2, and Stage 3 assets; Probability of Default, Loss Given Default, Exposure at Default; India's live ECL implementation date notified for April 1, 2027)"
+  },
+  {
+    "id": "S03-T09-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Lok Adalats"
+  },
+  {
+    "id": "S03-T09-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Debt Recovery Tribunals (DRTs) and DRATs"
+  },
+  {
+    "id": "S03-T09-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "SARFAESI Act, 2002 (non-court enforcement of secured assets)"
+  },
+  {
+    "id": "S03-T09-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Asset Reconstruction Companies (ARCs, NARCL/IDRCL, Security Receipts)"
+  },
+  {
+    "id": "S03-T09-C05",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Insolvency and Bankruptcy Code (IBC), 2016 (Corporate Insolvency Resolution Process/CIRP, moratorium, Committee of Creditors/CoC, Insolvency/Resolution Professional, NCLT/NCLAT, IBBI, haircut, liquidation waterfall)"
+  },
+  {
+    "id": "S03-T09-C06",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Inter-Creditor Agreement (ICA)"
+  },
+  {
+    "id": "S03-T09-C07",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Stressed-Asset Resolution & Insolvency",
+    "concept": "Specified Non-Financial Assets (SNFA) acquired in loan settlements (effective Oct 2026 under Resolution of Stressed Assets Directions, 2025)"
+  },
+  {
+    "id": "S03-T10-C01",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "Risk-Weighted Assets (RWA)"
+  },
+  {
+    "id": "S03-T10-C02",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "Capital-to-Risk-Weighted Assets Ratio (CRAR/CAR)"
+  },
+  {
+    "id": "S03-T10-C03",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "Tier 1 Capital (CET1 + AT1/perpetual CoCo bonds) vs. Tier 2 Capital"
+  },
+  {
+    "id": "S03-T10-C04",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "bank runs and contagion"
+  },
+  {
+    "id": "S03-T10-C05",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "Deposit Insurance (DICGC—deposit cap covering principal plus interest, insured vs. excluded entities, risk-based premium framework)"
+  },
+  {
+    "id": "S03-T10-C06",
+    "stage": 3,
+    "stage_title": "Inside a Commercial Bank",
+    "topic": "Bank Solvency & Safety Nets",
+    "concept": "bail-out vs. bail-in"
+  },
+  {
+    "id": "S04-T01-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Four Pillars",
+    "concept": "Financial institutions, financial markets, financial instruments, financial services"
+  },
+  {
+    "id": "S04-T02-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "RBI (banks, NBFCs, money market, G-Secs, FX, payments, credit info)"
+  },
+  {
+    "id": "S04-T02-C02",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "SEBI (equities, corporate debt, mutual funds, AIFs/VCFs, REITs/InvITs, stock exchanges, depositories, credit rating agencies)"
+  },
+  {
+    "id": "S04-T02-C03",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "IRDAI (insurance/reinsurance)"
+  },
+  {
+    "id": "S04-T02-C04",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "PFRDA (NPS, APY, pension funds, Central Recordkeeping Agencies/CRAs)"
+  },
+  {
+    "id": "S04-T02-C05",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "IFSCA (unified regulator at GIFT City IFSC)"
+  },
+  {
+    "id": "S04-T02-C06",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "Ministry of Corporate Affairs/MCA (Companies Act, Nidhi companies, IEPF, SFIO)"
+  },
+  {
+    "id": "S04-T02-C07",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "Department of Financial Services (DFS)"
+  },
+  {
+    "id": "S04-T02-C08",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "CBDT & CBIC"
+  },
+  {
+    "id": "S04-T02-C09",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Regulatory Architecture & Jurisdiction",
+    "concept": "Financial Stability and Development Council (FSDC) for inter-regulatory coordination"
+  },
+  {
+    "id": "S04-T03-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Central Bank (RBI)"
+  },
+  {
+    "id": "S04-T03-C02",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Scheduled vs. Non-Scheduled Banks (Second Schedule of RBI Act, 1934)"
+  },
+  {
+    "id": "S04-T03-C03",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Public Sector Banks/PSBs (SBI + nationalised banks)"
+  },
+  {
+    "id": "S04-T03-C04",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Private Sector Banks (old vs. new-generation)"
+  },
+  {
+    "id": "S04-T03-C05",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Foreign Banks (branch vs. Wholly Owned Subsidiary/WOS)"
+  },
+  {
+    "id": "S04-T03-C06",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Regional Rural Banks/RRBs (Centre:State:Sponsor Bank 50:15:35 equity, RRB Act 1976)"
+  },
+  {
+    "id": "S04-T03-C07",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Small Finance Banks/SFBs (including voluntary transition criteria to universal banks)"
+  },
+  {
+    "id": "S04-T03-C08",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Payments Banks (no lending, deposit cap, upgrade track record to SFBs)"
+  },
+  {
+    "id": "S04-T03-C09",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Local Area Banks/LABs"
+  },
+  {
+    "id": "S04-T03-C10",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Urban Co-operative Banks/UCBs (four-tier structure: Tier 1–4, governance directions)"
+  },
+  {
+    "id": "S04-T03-C11",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "Rural Co-operative Credit (short-term: StCB, DCCB, PACS; long-term: SCARDB, PCARDB)"
+  },
+  {
+    "id": "S04-T03-C12",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Bank Taxonomy in India",
+    "concept": "State Level Bankers' Committee (SLBC)"
+  },
+  {
+    "id": "S04-T04-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "NBFCs & Shadow Banking",
+    "concept": "Banks vs. NBFCs (demand deposits, clearing/payment system, DICGC, CRR/SLR distinctions)"
+  },
+  {
+    "id": "S04-T04-C02",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "NBFCs & Shadow Banking",
+    "concept": "Scale-Based Regulation (SBR—Base, Middle, Upper, Top Layers)"
+  },
+  {
+    "id": "S04-T04-C03",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "NBFCs & Shadow Banking",
+    "concept": "NBFC types (ICC, IFC, IDF-NBFC, NBFC-MFI, NBFC-Factor, Core Investment Company/CIC, Housing Finance Company/HFC, NBFC-Account Aggregator, NBFC-P2P, Gold-Loan NBFCs)"
+  },
+  {
+    "id": "S04-T04-C04",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "NBFCs & Shadow Banking",
+    "concept": "Nidhi companies (MCA-regulated)"
+  },
+  {
+    "id": "S04-T05-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Credit Infrastructure",
+    "concept": "Credit Information Companies/CICs (CIBIL, Equifax, Experian, CRIF—tracking repayment history) vs. Credit Rating Agencies/CRAs (CRISIL, ICRA, CARE, India Ratings, S&P, Moody's, Fitch, R&I—rating debt instruments and sovereigns; investment grade vs. speculative/junk grade)"
+  },
+  {
+    "id": "S04-T06-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Development Finance & AIFIs",
+    "concept": "NABARD (agri/rural refinance, RIDF), SIDBI (MSMEs), EXIM Bank (trade finance), NHB (housing refinance), NaBFID (infrastructure DFI, NaBFID Act 2021)"
+  },
+  {
+    "id": "S04-T06-C02",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Development Finance & AIFIs",
+    "concept": "plus IIFCL, IFCI, MUDRA, ECGC, DICGC"
+  },
+  {
+    "id": "S04-T07-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "RBI Act, 1934"
+  },
+  {
+    "id": "S04-T07-C02",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Banking Regulation Act, 1949 (key powers such as Sec 35A directions)"
+  },
+  {
+    "id": "S04-T07-C03",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "SBI Act, 1955"
+  },
+  {
+    "id": "S04-T07-C04",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Bank Nationalisation Acts (1970 & 1980)"
+  },
+  {
+    "id": "S04-T07-C05",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Payment and Settlement Systems Act, 2007"
+  },
+  {
+    "id": "S04-T07-C06",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "FEMA, 1999"
+  },
+  {
+    "id": "S04-T07-C07",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "PMLA, 2002"
+  },
+  {
+    "id": "S04-T07-C08",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Companies Act, 2013"
+  },
+  {
+    "id": "S04-T07-C09",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Bilateral Netting of Qualified Financial Contracts Act, 2020"
+  },
+  {
+    "id": "S04-T07-C10",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "IFSCA Act, 2019"
+  },
+  {
+    "id": "S04-T07-C11",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Core Statutes & Governance Reforms",
+    "concept": "Banking Laws (Amendment) Act, 2025 (19 amendments across five banking acts, including substantial-interest threshold revision to ₹2 crore, co-op bank director tenures up to 10 years, PSB statutory auditor remuneration, IEPF transfers, and simultaneous/successive nominations up to four persons)"
+  },
+  {
+    "id": "S04-T08-C01",
+    "stage": 4,
+    "stage_title": "Indian Financial System — Institutions, Regulators & Law",
+    "topic": "Landmark Committees & Strategic Blueprints",
+    "concept": "Narasimham I & II (reforms, NPAs, capital adequacy), Nachiket Mor (financial inclusion/differentiated banks), Urjit Patel (inflation targeting), P.J. Nayak (PSB governance), Internal Working Group/IWG (ownership & promoter stakes in private banks), Customer Service Committees (Talwar, Goiporia, Tarapore, Damodaran), Utkarsh medium-term strategies (2022, 2.0, 2029), FREE-AI Committee (August 2025 report on responsible/ethical AI in finance)"
+  },
+  {
+    "id": "S05-T01-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "Currency issuer (Minimum Reserve System; SPMCIL presses at Nashik/Dewas & BRBNMPL presses at Mysuru/Salboni; Government mints; demonetisation vs. withdrawal)"
+  },
+  {
+    "id": "S05-T01-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "banker to government (Ways and Means Advances/WMA, Special Drawing Facility/SDF, Overdraft)"
+  },
+  {
+    "id": "S05-T01-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "banker's bank"
+  },
+  {
+    "id": "S05-T01-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "Lender of Last Resort (LoLR)"
+  },
+  {
+    "id": "S05-T01-C05",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "custodian of forex reserves"
+  },
+  {
+    "id": "S05-T01-C06",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "regulator and supervisor"
+  },
+  {
+    "id": "S05-T01-C07",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Functions of a Central Bank",
+    "concept": "RBI surplus transfer (Economic Capital Framework / Bimal Jalan Committee)"
+  },
+  {
+    "id": "S05-T02-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Aggregates & Money Supply",
+    "concept": "M0 (Reserve Money / High-Powered Money), M1 (Narrow Money), M2, M3 (Broad Money), M4"
+  },
+  {
+    "id": "S05-T02-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Aggregates & Money Supply",
+    "concept": "Currency in Circulation (CiC) vs. Currency with the Public"
+  },
+  {
+    "id": "S05-T02-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Aggregates & Money Supply",
+    "concept": "money supply vs. banking-system liquidity (surplus/deficit)"
+  },
+  {
+    "id": "S05-T03-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Policy Framework",
+    "concept": "Objectives (price stability, growth, financial stability)"
+  },
+  {
+    "id": "S05-T03-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Policy Framework",
+    "concept": "Flexible Inflation Targeting/FIT (CPI-C target band, failure threshold of consecutive quarters)"
+  },
+  {
+    "id": "S05-T03-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Policy Framework",
+    "concept": "Monetary Policy Committee/MPC (composition, casting vote, bi-monthly vs. off-cycle meetings, Monetary Policy Report, stances—accommodative, neutral, calibrated tightening, withdrawal of accommodation)"
+  },
+  {
+    "id": "S05-T03-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Policy Framework",
+    "concept": "Impossible Trinity / Policy Trilemma (fixed FX, free capital movement, independent monetary policy—pick two)"
+  },
+  {
+    "id": "S05-T04-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Repo Rate (policy rate)"
+  },
+  {
+    "id": "S05-T04-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Standing Deposit Facility/SDF (collateral-free absorption floor)"
+  },
+  {
+    "id": "S05-T04-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Marginal Standing Facility/MSF (penal ceiling)"
+  },
+  {
+    "id": "S05-T04-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "fixed Reverse Repo"
+  },
+  {
+    "id": "S05-T04-C05",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Bank Rate (penal rate aligned with MSF)"
+  },
+  {
+    "id": "S05-T04-C06",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "LAF Corridor (SDF–Repo–MSF)"
+  },
+  {
+    "id": "S05-T04-C07",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Variable Rate Repo (VRR) & Reverse Repo (VRRR)"
+  },
+  {
+    "id": "S05-T04-C08",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "CRR (statutory reserve in cash, no interest, NDTL base) vs. SLR (liquid assets—cash, gold, G-Secs)"
+  },
+  {
+    "id": "S05-T04-C09",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "LTRO/TLTRO"
+  },
+  {
+    "id": "S05-T04-C10",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Open Market Operations (OMOs—outright vs. repo)"
+  },
+  {
+    "id": "S05-T04-C11",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Operation Twist"
+  },
+  {
+    "id": "S05-T04-C12",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Quantitative (General) Monetary Tools",
+    "concept": "Market Stabilisation Scheme (MSS—sterilisation)"
+  },
+  {
+    "id": "S05-T05-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Qualitative (Selective) Monetary Tools",
+    "concept": "Margin requirements, credit rationing, consumer credit regulation, direct action, moral suasion, publicity"
+  },
+  {
+    "id": "S05-T06-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Transmission",
+    "concept": "Channel flow (Policy Rate → Money Markets → Bond Yields → Deposit/MCLR/EBLR Rates → Credit/EMI/Capex → Aggregate Demand → CPI)"
+  },
+  {
+    "id": "S05-T06-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Monetary Transmission",
+    "concept": "reasons for incomplete/lagged transmission (small savings stickiness, fixed-rate deposits, bank balance sheets)"
+  },
+  {
+    "id": "S05-T07-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Unconventional Monetary Policy (Global Context)",
+    "concept": "Quantitative Easing (QE), Quantitative Tightening (QT), Zero/Negative Interest Rate Policy (ZIRP/NIRP), Forward Guidance, Yield Curve Control (YCC), Taper Tantrum, Helicopter Money"
+  },
+  {
+    "id": "S05-T07-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Unconventional Monetary Policy (Global Context)",
+    "concept": "central bank dual mandate (US Federal Reserve) vs. single inflation mandate (ECB)"
+  },
+  {
+    "id": "S05-T08-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "Basel I, II, III, and finalizing reforms (\"Basel IV\"—standardized approaches, output floors, FRTB)"
+  },
+  {
+    "id": "S05-T08-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "Three Pillars (Minimum Capital Requirements, Supervisory Review/ICAAP, Market Discipline)"
+  },
+  {
+    "id": "S05-T08-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "Capital Conservation Buffer (CCB), Countercyclical Capital Buffer (CCyB), Leverage Ratio"
+  },
+  {
+    "id": "S05-T08-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "Liquidity Coverage Ratio/LCR (30-day stress, HQLA) vs. Net Stable Funding Ratio/NSFR (1-year stable funding)"
+  },
+  {
+    "id": "S05-T08-C05",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "D-SIBs and D-SIIs"
+  },
+  {
+    "id": "S05-T08-C06",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Basel Norms & Capital/Liquidity Standards",
+    "concept": "RBI Credit Risk Standardized Approach Directions, 2026 (risk weights across project finance, retail, housing)"
+  },
+  {
+    "id": "S05-T09-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Microprudential vs. macroprudential regulation"
+  },
+  {
+    "id": "S05-T09-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Asset-Liability Management (ALM—maturity mismatch, duration gap)"
+  },
+  {
+    "id": "S05-T09-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "stress testing"
+  },
+  {
+    "id": "S05-T09-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Prompt Corrective Action (PCA—triggers on capital, asset quality, leverage across SCBs, UCBs, NBFCs)"
+  },
+  {
+    "id": "S05-T09-C05",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Large Exposure Framework (LEF—single borrower / connected group caps)"
+  },
+  {
+    "id": "S05-T09-C06",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Bulk Deposit definitions"
+  },
+  {
+    "id": "S05-T09-C07",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "Priority Sector Lending/PSL (overall/sub-targets for agriculture, SMF, micro-enterprises, weaker sections; PSLCs; RIDF shortfall deposits)"
+  },
+  {
+    "id": "S05-T09-C08",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Supervision, Exposure & Directed Lending",
+    "concept": "supervisory governance and RBI UCB Governance Directions, 2025/2026"
+  },
+  {
+    "id": "S05-T10-C01",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "Internal Ombudsman (IO) Scheme"
+  },
+  {
+    "id": "S05-T10-C02",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "Reserve Bank – Integrated Ombudsman Scheme (RB-IOS)"
+  },
+  {
+    "id": "S05-T10-C03",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "DEA Fund (unclaimed deposits ≥10 years) and UDGAM portal"
+  },
+  {
+    "id": "S05-T10-C04",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "Citizen's Charter"
+  },
+  {
+    "id": "S05-T10-C05",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "PRAVAAH (regulatory application portal)"
+  },
+  {
+    "id": "S05-T10-C06",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "Antardrishti (financial inclusion dashboard)"
+  },
+  {
+    "id": "S05-T10-C07",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "Mission SAKSHAM (UCB capacity building)"
+  },
+  {
+    "id": "S05-T10-C08",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "BSR Code"
+  },
+  {
+    "id": "S05-T10-C09",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "FI-Index (0–100 scale, no base year, annual in July; Access 35%, Usage 45%, Quality 20%)"
+  },
+  {
+    "id": "S05-T10-C10",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "National Strategy for Financial Education (NSFE—5 Cs) & Financial Education Programme for Adults (FEPA)"
+  },
+  {
+    "id": "S05-T10-C11",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "RegTech/SupTech"
+  },
+  {
+    "id": "S05-T10-C12",
+    "stage": 5,
+    "stage_title": "Central Banking, Monetary Policy & Bank Regulation",
+    "topic": "Depositor Protection, Inclusion & SupTech",
+    "concept": "cybersecurity (GUARD framework for UCBs, CERT-In coordination, operational resilience)"
+  },
+  {
+    "id": "S06-T01-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Market Structure",
+    "concept": "Primary (new issuance) vs. secondary (resale) markets"
+  },
+  {
+    "id": "S06-T01-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Market Structure",
+    "concept": "exchange-traded (organised) vs. over-the-counter (OTC)"
+  },
+  {
+    "id": "S06-T01-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Market Structure",
+    "concept": "retail vs. institutional investors (QIBs, DIIs, FPIs)"
+  },
+  {
+    "id": "S06-T01-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Market Structure",
+    "concept": "market makers and bid–ask spread"
+  },
+  {
+    "id": "S06-T02-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Call Money (1 day), Notice Money (2–14 days), Term Money (15 days–1 year)"
+  },
+  {
+    "id": "S06-T02-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Treasury Bills/T-Bills (91, 182, 364 days; zero-coupon discount instruments) and Cash Management Bills/CMBs (<91 days)"
+  },
+  {
+    "id": "S06-T02-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Certificate of Deposit/CD (banks/AIFIs)"
+  },
+  {
+    "id": "S06-T02-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Commercial Paper/CP (corporates/NBFCs)"
+  },
+  {
+    "id": "S06-T02-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Commercial Bills and Rediscounting"
+  },
+  {
+    "id": "S06-T02-C06",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "Tri-party Repo (TREPS) vs. Market Repo"
+  },
+  {
+    "id": "S06-T02-C07",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Money Market (Debt ≤ 1 Year)",
+    "concept": "reference benchmarks (MIBOR, SOFR post-LIBOR)"
+  },
+  {
+    "id": "S06-T03-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Bond / Fixed-Income Market (> 1 Year)",
+    "concept": "Bond anatomy (face value, coupon rate, maturity/tenor, current yield, Yield to Maturity/YTM)"
+  },
+  {
+    "id": "S06-T03-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Bond / Fixed-Income Market (> 1 Year)",
+    "concept": "inverse price–yield relationship (why rising interest rates push existing bond prices down)"
+  },
+  {
+    "id": "S06-T03-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Bond / Fixed-Income Market (> 1 Year)",
+    "concept": "duration and convexity"
+  },
+  {
+    "id": "S06-T03-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Bond / Fixed-Income Market (> 1 Year)",
+    "concept": "yield curve shapes (normal, flat, inverted—recession signal)"
+  },
+  {
+    "id": "S06-T03-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Bond / Fixed-Income Market (> 1 Year)",
+    "concept": "credit spread"
+  },
+  {
+    "id": "S06-T04-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Government Securities/G-Secs (fixed-rate, floating-rate/FRB, inflation-indexed, zero-coupon, STRIPS)"
+  },
+  {
+    "id": "S06-T04-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "State Government Securities/SDLs (SGS)"
+  },
+  {
+    "id": "S06-T04-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Sovereign Green Bonds (SGrBs)"
+  },
+  {
+    "id": "S06-T04-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Sovereign Gold Bonds (SGBs—caps, redemption, taxation)"
+  },
+  {
+    "id": "S06-T04-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Primary Dealers (PDs)"
+  },
+  {
+    "id": "S06-T04-C06",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "e-Kuber and RBI Retail Direct"
+  },
+  {
+    "id": "S06-T04-C07",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Fully Accessible Route (FAR) and global bond index inclusion (JP Morgan EM Bond Index, Bloomberg, FTSE)"
+  },
+  {
+    "id": "S06-T04-C08",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Corporate Bonds & Debentures (secured/unsecured, convertible/NCDs)"
+  },
+  {
+    "id": "S06-T04-C09",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "AT1/perpetual bonds"
+  },
+  {
+    "id": "S06-T04-C10",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Zero Coupon Zero Principal (ZCZP) bonds on the Social Stock Exchange (SSE)"
+  },
+  {
+    "id": "S06-T04-C11",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Masala Bonds (INR-denominated offshore)"
+  },
+  {
+    "id": "S06-T04-C12",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Municipal Bonds"
+  },
+  {
+    "id": "S06-T04-C13",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "CCIL (central counterparty for G-Secs/FX) and NDS-OM"
+  },
+  {
+    "id": "S06-T04-C14",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Sovereign & Corporate Debt Instruments",
+    "concept": "Bond ETFs (e.g., Bharat Bond)"
+  },
+  {
+    "id": "S06-T05-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "Common vs. preference shares"
+  },
+  {
+    "id": "S06-T05-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "dividends vs. capital gains"
+  },
+  {
+    "id": "S06-T05-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "corporate actions (bonus issue, stock split, rights issue, buyback)"
+  },
+  {
+    "id": "S06-T05-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "going public—IPO (book building, price band, cut-off price, RHP, anchor investors, SME IPOs), FPO, OFS, QIP, private placement"
+  },
+  {
+    "id": "S06-T05-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "stock exchanges (NSE, BSE) and benchmark indices (Sensex, NIFTY 50—free-float market-cap weighted)"
+  },
+  {
+    "id": "S06-T05-C06",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "order types (market, limit, stop-loss)"
+  },
+  {
+    "id": "S06-T05-C07",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "circuit breakers/price bands"
+  },
+  {
+    "id": "S06-T05-C08",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "India VIX"
+  },
+  {
+    "id": "S06-T05-C09",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "short selling and margin trading"
+  },
+  {
+    "id": "S06-T05-C10",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "rolling settlement (T+1, T+0)"
+  },
+  {
+    "id": "S06-T05-C11",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "clearing corporations"
+  },
+  {
+    "id": "S06-T05-C12",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "depositories (NSDL, CDSL)"
+  },
+  {
+    "id": "S06-T05-C13",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "Demat & Basic Services Demat Account (BSDA)"
+  },
+  {
+    "id": "S06-T05-C14",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "ASBA"
+  },
+  {
+    "id": "S06-T05-C15",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "UPI-based IPO applications"
+  },
+  {
+    "id": "S06-T05-C16",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Equity / Capital Market",
+    "concept": "market misconduct (insider trading, UPSI, SEBI LODR regulations, front-running, pump-and-dump)"
+  },
+  {
+    "id": "S06-T06-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "Mutual Funds (open- vs. closed-ended; equity, debt, hybrid, liquid, overnight, index funds)"
+  },
+  {
+    "id": "S06-T06-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "Net Asset Value (NAV)"
+  },
+  {
+    "id": "S06-T06-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "Total Expense Ratio (TER)"
+  },
+  {
+    "id": "S06-T06-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "direct vs. regular plans"
+  },
+  {
+    "id": "S06-T06-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "exit load"
+  },
+  {
+    "id": "S06-T06-C06",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "SIP and AUM"
+  },
+  {
+    "id": "S06-T06-C07",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "active vs. passive investing"
+  },
+  {
+    "id": "S06-T06-C08",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "ETFs"
+  },
+  {
+    "id": "S06-T06-C09",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "REITs (real estate) and InvITs (infrastructure)"
+  },
+  {
+    "id": "S06-T06-C10",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Pooled Investment Vehicles",
+    "concept": "Alternative Investment Funds/AIFs (Categories I/II/III, VCFs, hedge funds, PE)"
+  },
+  {
+    "id": "S06-T07-C01",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "Underlying asset"
+  },
+  {
+    "id": "S06-T07-C02",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "hedging vs. speculation vs. arbitrage"
+  },
+  {
+    "id": "S06-T07-C03",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "Forwards (OTC) vs. Futures (exchange-traded, mark-to-market)"
+  },
+  {
+    "id": "S06-T07-C04",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "Options (Call vs. Put, buyer vs. writer, strike price, premium, in/at/out-of-the-money)"
+  },
+  {
+    "id": "S06-T07-C05",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "Swaps (Interest Rate Swaps, Currency Swaps, Credit Default Swaps/CDS)"
+  },
+  {
+    "id": "S06-T07-C06",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "central counterparties (CCPs) and bilateral netting"
+  },
+  {
+    "id": "S06-T07-C07",
+    "stage": 6,
+    "stage_title": "Financial Markets & Instruments",
+    "topic": "Derivatives & Securitisation",
+    "concept": "securitisation (converting loans to tradable securities via SPVs, Pass-Through Certificates/PTCs, senior/mezzanine/equity tranches, credit enhancement)"
+  },
+  {
+    "id": "S07-T01-C01",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Settlement Architecture",
+    "concept": "Clearing vs. settlement"
+  },
+  {
+    "id": "S07-T01-C02",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Settlement Architecture",
+    "concept": "settlement finality"
+  },
+  {
+    "id": "S07-T01-C03",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Settlement Architecture",
+    "concept": "gross vs. net settlement"
+  },
+  {
+    "id": "S07-T01-C04",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Settlement Architecture",
+    "concept": "Deferred Net Settlement (DNS) vs. Real-Time Gross Settlement (RTGS)"
+  },
+  {
+    "id": "S07-T01-C05",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Settlement Architecture",
+    "concept": "nostro, vostro, and loro accounts"
+  },
+  {
+    "id": "S07-T02-C01",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Indian Payment Rails",
+    "concept": "RTGS (large-value, real-time gross), NEFT (batch-settled), IMPS (24×7 instant by NPCI), CTS (Cheque Truncation System), NACH (bulk recurring debit/credit), AePS (Aadhaar-enabled), BBPS (bill payments), NETC FASTag, RuPay"
+  },
+  {
+    "id": "S07-T02-C02",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Indian Payment Rails",
+    "concept": "UPI architecture (NPCI switch, Issuer/Acquirer banks, PSP, TPAP; P2P vs. P2M; UPI Lite/Lite X offline, UPI 123PAY, UPI AutoPay, UPI Circle, Credit Line on UPI, cross-border linkages like PayNow)"
+  },
+  {
+    "id": "S07-T03-C01",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Cards, Devices & Messaging",
+    "concept": "Debit vs. credit vs. Prepaid Payment Instruments/PPIs (closed, semi-closed, open)"
+  },
+  {
+    "id": "S07-T03-C02",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Cards, Devices & Messaging",
+    "concept": "Merchant Discount Rate (MDR), interchange fee, card networks, tokenisation, chargebacks, POS/QR/soundbox"
+  },
+  {
+    "id": "S07-T03-C03",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Cards, Devices & Messaging",
+    "concept": "on-us vs. off-us ATMs, White Label ATMs (non-bank owned) vs. Brown Label ATMs"
+  },
+  {
+    "id": "S07-T03-C04",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Cards, Devices & Messaging",
+    "concept": "messaging networks (INFINET, SFMS, SWIFT, ISO 20022)"
+  },
+  {
+    "id": "S07-T04-C01",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Payment Intermediaries & Digital Lending",
+    "concept": "Payment System Operators (PSOs—NPCI, CCIL) vs. Payment Gateways (PGs) vs. Payment Aggregators (PAs—online, physical, cross-border PA-CB; consolidated RBI PA Directions, 2025)"
+  },
+  {
+    "id": "S07-T04-C02",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Payment Intermediaries & Digital Lending",
+    "concept": "RBI Digital Lending Directions, 2025 (Regulated Entities/REs, Lending Service Providers/LSPs, Digital Lending Apps/DLAs reported on CIMS portal, Key Fact Statement/KFS, Annual Percentage Rate/APR, cooling-off period, Default Loss Guarantee/DLG capped at 5% with 120-day invocation)"
+  },
+  {
+    "id": "S07-T04-C03",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Payment Intermediaries & Digital Lending",
+    "concept": "Self-Regulatory Organisation for Fintech (SRO-FT)"
+  },
+  {
+    "id": "S07-T04-C04",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Payment Intermediaries & Digital Lending",
+    "concept": "TReDS (MSME invoice discounting/factoring platforms—RXIL, M1xchange, Invoicemart)"
+  },
+  {
+    "id": "S07-T04-C05",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Payment Intermediaries & Digital Lending",
+    "concept": "Indo-Nepal Remittance Facility (INRF)"
+  },
+  {
+    "id": "S07-T05-C01",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "Open, interoperable public rails (India Stack—Identity/Aadhaar/e-KYC/V-CIP, Payments/UPI, Data/DigiLocker/Account Aggregator/DEPA)"
+  },
+  {
+    "id": "S07-T05-C02",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "ONDC and OCEN"
+  },
+  {
+    "id": "S07-T05-C03",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "Central Bank Digital Currency (CBDC—e₹-R retail vs. e₹-W wholesale; token vs. account-based; CBDC vs. UPI vs. cryptocurrencies vs. stablecoins)"
+  },
+  {
+    "id": "S07-T05-C04",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "blockchain/DLT and smart contracts"
+  },
+  {
+    "id": "S07-T05-C05",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "AML/CFT/KYC norms"
+  },
+  {
+    "id": "S07-T05-C06",
+    "stage": 7,
+    "stage_title": "Payments, Settlement Systems & Fintech Infrastructure",
+    "topic": "Digital Public Infrastructure (DPI) & Emerging Tech",
+    "concept": "AI governance in financial institutions (FREE-AI pillars)"
+  },
+  {
+    "id": "S08-T01-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Foundations",
+    "concept": "Fiscal policy vs. monetary policy (expansionary/counter-cyclical vs. contractionary/pro-cyclical)"
+  },
+  {
+    "id": "S08-T01-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Foundations",
+    "concept": "three Government Funds (Consolidated Fund of India, Contingency Fund, Public Account)"
+  },
+  {
+    "id": "S08-T01-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Foundations",
+    "concept": "Money Bill, Appropriation Bill, Finance Bill"
+  },
+  {
+    "id": "S08-T01-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Foundations",
+    "concept": "Vote on Account vs. Interim vs. Full Budget"
+  },
+  {
+    "id": "S08-T01-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Foundations",
+    "concept": "budget types (surplus, balanced, deficit, zero-based, outcome, gender, green)"
+  },
+  {
+    "id": "S08-T02-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Union Budget Classification",
+    "concept": "Revenue Receipts (direct + indirect tax net of state devolution; non-tax—RBI/PSU dividends, interest, fees) vs. Capital Receipts (debt-creating borrowings vs. non-debt-creating disinvestment/loan recoveries)"
+  },
+  {
+    "id": "S08-T02-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Union Budget Classification",
+    "concept": "Revenue Expenditure (interest, subsidies, salaries, pensions, grants—non-asset-creating) vs. Capital Expenditure/CapEx (asset-creating infra, defence hardware, capex loans—higher multiplier)"
+  },
+  {
+    "id": "S08-T03-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "Revenue Deficit (RD = Revenue Exp − Revenue Receipts)"
+  },
+  {
+    "id": "S08-T03-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "Effective Revenue Deficit (ERD = RD − grants for capital asset creation)"
+  },
+  {
+    "id": "S08-T03-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "Fiscal Deficit (FD = Total Exp − Total Non-Debt Receipts = total borrowing requirement)"
+  },
+  {
+    "id": "S08-T03-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "Primary Deficit (PD = FD − Interest Payments)"
+  },
+  {
+    "id": "S08-T03-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "monetised deficit"
+  },
+  {
+    "id": "S08-T03-C06",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "deficit financing"
+  },
+  {
+    "id": "S08-T03-C07",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "crowding out vs. crowding in"
+  },
+  {
+    "id": "S08-T03-C08",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "fiscal drag"
+  },
+  {
+    "id": "S08-T03-C09",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "automatic stabilisers"
+  },
+  {
+    "id": "S08-T03-C10",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "debt-to-GDP ratio and debt sustainability"
+  },
+  {
+    "id": "S08-T03-C11",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Deficits & Fiscal Sustainability",
+    "concept": "FRBM Act, 2003 (escape clause, consolidation glide path)"
+  },
+  {
+    "id": "S08-T04-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Federalism",
+    "concept": "Finance Commission (Article 280; vertical vs. horizontal devolution criteria, grants-in-aid; 16th FC)"
+  },
+  {
+    "id": "S08-T04-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Federalism",
+    "concept": "Central Sector (CS) vs. Centrally Sponsored Schemes (CSS)"
+  },
+  {
+    "id": "S08-T04-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Federalism",
+    "concept": "GST Compensation Cess"
+  },
+  {
+    "id": "S08-T04-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Federalism",
+    "concept": "state off-budget borrowings"
+  },
+  {
+    "id": "S08-T04-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Fiscal Federalism",
+    "concept": "50-year interest-free capex loans"
+  },
+  {
+    "id": "S08-T05-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "Progressive vs. regressive vs. proportional taxes"
+  },
+  {
+    "id": "S08-T05-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "specific vs. ad valorem"
+  },
+  {
+    "id": "S08-T05-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "tax impact vs. tax incidence"
+  },
+  {
+    "id": "S08-T05-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "tax-to-GDP ratio and tax buoyancy"
+  },
+  {
+    "id": "S08-T05-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "personal income tax (old vs. new regime, slabs, rebate, surcharge, cess, marginal relief), corporate tax, capital gains (STCG/LTCG), STT, MAT/AMT, TDS/TCS, Black Money Act"
+  },
+  {
+    "id": "S08-T05-C06",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "Income-tax Act, 2025 (replacing the 1961 Act effective April 1, 2026) and Income-tax Rules, 2026 (streamlined compliance and new forms)"
+  },
+  {
+    "id": "S08-T05-C07",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "GST (destination-based consumption tax, CGST/SGST/IGST/UTGST, Input Tax Credit/ITC, reverse charge, composition scheme, GST Council, e-invoicing, e-way bill, subsumed taxes vs. excluded items like fuel/alcohol)"
+  },
+  {
+    "id": "S08-T05-C08",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "customs duties (BCD, anti-dumping, countervailing)"
+  },
+  {
+    "id": "S08-T05-C09",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Indian Direct & Indirect Taxation",
+    "concept": "international tax (DTAA, transfer pricing, BEPS/Pillar Two global minimum tax, tax havens, retrospective tax/arbitration)"
+  },
+  {
+    "id": "S08-T06-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "National Small Savings Fund (NSSF—PPF, SSY, SCSS, NSC, KVP, MIS, formula-linked rate resets)"
+  },
+  {
+    "id": "S08-T06-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "EPF/EPS/EPFO"
+  },
+  {
+    "id": "S08-T06-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "defined-benefit (OPS) vs. defined-contribution (NPS Tier I/II, partial withdrawal, annuity)"
+  },
+  {
+    "id": "S08-T06-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "Atal Pension Yojana (APY)"
+  },
+  {
+    "id": "S08-T06-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "Direct Benefit Transfer (JAM trinity)"
+  },
+  {
+    "id": "S08-T06-C06",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Small Savings, Pensions & Subsidies",
+    "concept": "food, fertiliser (urea vs. NBS), and fuel subsidies"
+  },
+  {
+    "id": "S08-T07-C01",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Infrastructure Finance",
+    "concept": "PPP models (EPC, BOT, BOOT, DBFOT, Hybrid Annuity Model/HAM)"
+  },
+  {
+    "id": "S08-T07-C02",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Infrastructure Finance",
+    "concept": "Viability Gap Funding (VGF)"
+  },
+  {
+    "id": "S08-T07-C03",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Infrastructure Finance",
+    "concept": "National Infrastructure Pipeline (NIP)"
+  },
+  {
+    "id": "S08-T07-C04",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Infrastructure Finance",
+    "concept": "National Monetization Pipeline (NMP—brownfield leasing/asset recycling vs. disinvestment)"
+  },
+  {
+    "id": "S08-T07-C05",
+    "stage": 8,
+    "stage_title": "Public Finance, Fiscal Policy, Budget & Taxation",
+    "topic": "Infrastructure Finance",
+    "concept": "NIIF (sovereign/quasi-sovereign fund)"
+  },
+  {
+    "id": "S09-T01-C01",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Double-entry country accounting"
+  },
+  {
+    "id": "S09-T01-C02",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Current Account (visible merchandise trade balance + invisibles: services, primary income/dividends/interest, secondary income/remittances)"
+  },
+  {
+    "id": "S09-T01-C03",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Current Account Deficit (CAD) and Twin Deficits (Fiscal + CAD)"
+  },
+  {
+    "id": "S09-T01-C04",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Capital Account vs. Financial Account (FDI, FPI, ECBs, NRI deposits, banking capital, trade credit)"
+  },
+  {
+    "id": "S09-T01-C05",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Net Errors & Omissions"
+  },
+  {
+    "id": "S09-T01-C06",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "autonomous vs. accommodating items"
+  },
+  {
+    "id": "S09-T01-C07",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Balance of Payments (BoP)",
+    "concept": "Current Account Convertibility (full in India) vs. Capital Account Convertibility (partial; Tarapore Committee)"
+  },
+  {
+    "id": "S09-T02-C01",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "FDI (long-term, control, greenfield vs. brownfield, automatic vs. government route) vs. FPI/FII (portfolio, short-term/\"hot money\", equity/debt)"
+  },
+  {
+    "id": "S09-T02-C02",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "External Commercial Borrowings (ECBs)"
+  },
+  {
+    "id": "S09-T02-C03",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "NRI accounts (NRE, NRO, FCNR(B))"
+  },
+  {
+    "id": "S09-T02-C04",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "short-term (residual maturity) vs. long-term external debt"
+  },
+  {
+    "id": "S09-T02-C05",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "four Forex Reserve components (Foreign Currency Assets/FCAs, Gold, SDRs, Reserve Tranche Position/RTP in IMF)"
+  },
+  {
+    "id": "S09-T02-C06",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Capital Flows, External Debt & Forex Reserves",
+    "concept": "reserve adequacy (import cover in months, Guidotti–Greenspan rule, reserves-to-external-debt ratio)"
+  },
+  {
+    "id": "S09-T03-C01",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "Appreciation vs. depreciation (market-driven)"
+  },
+  {
+    "id": "S09-T03-C02",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "revaluation vs. devaluation (policy-driven)"
+  },
+  {
+    "id": "S09-T03-C03",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "fixed/pegged, floating, and managed float (\"dirty float\") regimes"
+  },
+  {
+    "id": "S09-T03-C04",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "currency board and dollarisation"
+  },
+  {
+    "id": "S09-T03-C05",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "NEER vs. REER (>100 implies overvaluation/export headwind)"
+  },
+  {
+    "id": "S09-T03-C06",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "spot vs. forward rates, forward premia, FX swaps/futures, hedging, Unhedged Foreign Currency Exposure (UFCE), carry trade"
+  },
+  {
+    "id": "S09-T03-C07",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "exchange-rate pass-through (weak currency → imported inflation)"
+  },
+  {
+    "id": "S09-T03-C08",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "capital flight"
+  },
+  {
+    "id": "S09-T03-C09",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "Dutch Disease"
+  },
+  {
+    "id": "S09-T03-C10",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "Exchange Rates & FX Markets",
+    "concept": "FEMA (Authorised Dealers, Liberalised Remittance Scheme/LRS)"
+  },
+  {
+    "id": "S09-T04-C01",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "Comparative advantage"
+  },
+  {
+    "id": "S09-T04-C02",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "terms of trade"
+  },
+  {
+    "id": "S09-T04-C03",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "tariff vs. non-tariff barriers (quotas, SPS, standards), export restrictions, Minimum Export Price (MEP), anti-dumping/countervailing duties, rules of origin"
+  },
+  {
+    "id": "S09-T04-C04",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "trade bloc ladder (PTA → FTA → CECA/CEPA → Customs Union → Common Market → Economic Union)"
+  },
+  {
+    "id": "S09-T04-C05",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "MFN and National Treatment principles"
+  },
+  {
+    "id": "S09-T04-C06",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "India's Foreign Trade Policy concepts (remission vs. exemption—RoDTEP, Advance Authorisation, EPCG, SEZs/EOUs, Towns of Export Excellence, SCOMET dual-use list)"
+  },
+  {
+    "id": "S09-T04-C07",
+    "stage": 9,
+    "stage_title": "External Sector, Balance of Payments, Trade & Forex",
+    "topic": "International Trade & Geo-economics",
+    "concept": "Global Value Chains (GVCs), geo-economic fragmentation, friend-shoring/near-shoring, de-dollarisation, Rupee internationalisation (Special Rupee Vostro Accounts/SRVAs)"
+  },
+  {
+    "id": "S10-T01-C01",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "Risk pooling, premium, sum assured, deductible/co-pay, riders, underwriting, actuarial science, reinsurance"
+  },
+  {
+    "id": "S10-T01-C02",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "indemnity vs. benefit contracts"
+  },
+  {
+    "id": "S10-T01-C03",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "life (term, endowment, ULIP, annuity) vs. general (motor, fire, marine, crop) vs. health insurance"
+  },
+  {
+    "id": "S10-T01-C04",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "bancassurance"
+  },
+  {
+    "id": "S10-T01-C05",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "metrics (insurance penetration = premium/GDP, insurance density = premium/population, claim settlement ratio, combined ratio, solvency ratio)"
+  },
+  {
+    "id": "S10-T01-C06",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Insurance Core",
+    "concept": "D-SIIs"
+  },
+  {
+    "id": "S10-T02-C01",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Inclusion & Rural Credit",
+    "concept": "Business Correspondents (BCs / Bank Mitras), BSBDA and BSBDA-Small accounts, SHG–Bank Linkage Programme (NABARD), Joint Liability Groups (JLGs), microfinance institutions (NBFC-MFIs), micro-insurance, crop insurance (PMFBY—farmer vs. actuarial premium, yield vs. weather-based)"
+  },
+  {
+    "id": "S10-T02-C02",
+    "stage": 10,
+    "stage_title": "Insurance, Financial Inclusion & Microfinance",
+    "topic": "Inclusion & Rural Credit",
+    "concept": "consumer traps (mis-selling, dark patterns, predatory lending)"
+  },
+  {
+    "id": "S11-T01-C01",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Monetary History",
+    "concept": "Gold Standard"
+  },
+  {
+    "id": "S11-T01-C02",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Monetary History",
+    "concept": "Bretton Woods System (1944, USD-gold peg, 1971 Nixon Shock collapse)"
+  },
+  {
+    "id": "S11-T01-C03",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Monetary History",
+    "concept": "Washington Consensus"
+  },
+  {
+    "id": "S11-T02-C01",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Multilateral Institutions",
+    "concept": "IMF (BoP crisis lending, quotas, SDR basket of 5 currencies, Article IV consultations, SBA/EFF)"
+  },
+  {
+    "id": "S11-T02-C02",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Multilateral Institutions",
+    "concept": "World Bank Group (IBRD, IDA, IFC, MIGA, ICSID—concessional vs. market lending, private-sector/political-risk arms)"
+  },
+  {
+    "id": "S11-T02-C03",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Multilateral Institutions",
+    "concept": "BIS (\"central bank of central banks\", BCBS) and Financial Stability Board/FSB"
+  },
+  {
+    "id": "S11-T02-C04",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Multilateral Institutions",
+    "concept": "regional/new MDBs (ADB, AIIB, NDB, EIB, EBRD)"
+  },
+  {
+    "id": "S11-T03-C01",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "WTO (Agreement on Agriculture—Amber/Blue/Green Box subsidies, TRIPS, GATS, TRIMS, Dispute Settlement Body, Peace Clause)"
+  },
+  {
+    "id": "S11-T03-C02",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "FATF (Grey vs. Black List, mutual evaluation, AML/CFT)"
+  },
+  {
+    "id": "S11-T03-C03",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "OECD (BEPS)"
+  },
+  {
+    "id": "S11-T03-C04",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "G20 (Sherpa vs. Finance Track, B20)"
+  },
+  {
+    "id": "S11-T03-C05",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "G7"
+  },
+  {
+    "id": "S11-T03-C06",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "BRICS"
+  },
+  {
+    "id": "S11-T03-C07",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "OPEC/OPEC+"
+  },
+  {
+    "id": "S11-T03-C08",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "EU/Eurozone"
+  },
+  {
+    "id": "S11-T03-C09",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Global Governance & Blocs",
+    "concept": "EFTA"
+  },
+  {
+    "id": "S11-T04-C01",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "Great Depression (1929)"
+  },
+  {
+    "id": "S11-T04-C02",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "India's 1991 BoP Crisis & LPG Reforms"
+  },
+  {
+    "id": "S11-T04-C03",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "East Asian Financial Crisis (1997—currency/maturity mismatch)"
+  },
+  {
+    "id": "S11-T04-C04",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "Dot-Com Bubble (2000)"
+  },
+  {
+    "id": "S11-T04-C05",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "2008 Global Financial Crisis (subprime mortgages, MBS/CDOs, Lehman Brothers, \"too big to fail\")"
+  },
+  {
+    "id": "S11-T04-C06",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "Eurozone Sovereign Debt Crisis (2010–12)"
+  },
+  {
+    "id": "S11-T04-C07",
+    "stage": 11,
+    "stage_title": "Global Financial Architecture & Crisis History",
+    "topic": "Benchmark Financial Crises (Causal Models)",
+    "concept": "India's Twin Balance Sheet Problem & 2018 IL&FS/NBFC liquidity crunch"
+  },
+  {
+    "id": "S12-T01-C01",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "Mitigation vs. adaptation"
+  },
+  {
+    "id": "S12-T01-C02",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "carbon pricing (carbon tax vs. cap-and-trade / Emissions Trading System / carbon markets)"
+  },
+  {
+    "id": "S12-T01-C03",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "carbon credits/offsets"
+  },
+  {
+    "id": "S12-T01-C04",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "CBAM (Carbon Border Adjustment Mechanism)"
+  },
+  {
+    "id": "S12-T01-C05",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "NDCs and Net Zero"
+  },
+  {
+    "id": "S12-T01-C06",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "greenwashing"
+  },
+  {
+    "id": "S12-T01-C07",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "green/social/sustainability/sustainability-linked bonds"
+  },
+  {
+    "id": "S12-T01-C08",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "blended finance"
+  },
+  {
+    "id": "S12-T01-C09",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "green taxonomy"
+  },
+  {
+    "id": "S12-T01-C10",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "green deposits"
+  },
+  {
+    "id": "S12-T01-C11",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "physical risk vs. transition risk on bank balance sheets"
+  },
+  {
+    "id": "S12-T01-C12",
+    "stage": 12,
+    "stage_title": "Green Finance, Climate Economics & Essential Reports",
+    "topic": "Climate & Sustainable Finance",
+    "concept": "TCFD, ESG, BRSR, PCAF (financed emissions), Green Climate Fund (GCF)"
+  }
+]

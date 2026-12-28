@@ -1,0 +1,6 @@
+{
+  "name": "Mi Maestro",
+  "description": "Banking and finance concept mastery app with daily random popups, structured stage-and-topic directory, runtime AI explanations, and local caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

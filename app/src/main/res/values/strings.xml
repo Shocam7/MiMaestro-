@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Mi Maestro</string>
+    <string name="nav_directory">Directory</string>
+    <string name="nav_saved">Library</string>
+    <string name="cd_close_popup">Close concept popup</string>
+    <string name="cd_random_concept">Open random concept</string>
+    <string name="cd_search_concepts">Search concepts</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_regenerate">Regenerate explanation</string>
+    <string name="cd_cached_indicator">Explanation saved locally</string>
+    <string name="cd_uncached_indicator">Not yet generated</string>
+    <string name="cd_expand_stage">Toggle stage</string>
+    <string name="popup_eyebrow">Daily Insight</string>
+    <string name="action_another_random">Another</string>
+    <string name="action_close_browse">Browse Directory</string>
+    <string name="status_cached">Saved Offline</string>
+    <string name="status_live">Live AI</string>
+    <string name="status_generating">Generating explanation…</string>
+    <string name="retry">Try Again</string>
+    <string name="empty_library_title">Your library is empty</string>
+    <string name="empty_library_subtitle">Open any concept or spin a random insight to generate and store its explanation for instant offline reading.</string>
+    <string name="empty_search_title">No matching concepts</string>
+    <string name="empty_search_subtitle">Try searching by concept name, topic, stage title, or concept ID.</string>
+    <string name="nav_prompt">Prompt</string>
+    <string name="prompt_subtitle">Customize how AI explanations are generated. Changes are saved permanently on this device.</string>
+    <string name="prompt_status_custom">Custom Prompt Active</string>
+    <string name="prompt_status_default">Default Prompt Active</string>
+    <string name="prompt_save">Save Permanently</string>
+    <string name="prompt_reset">Reset Default</string>
+    <string name="prompt_saved_message">Prompt saved permanently</string>
+    <string name="prompt_reset_message">Prompt restored to default</string>
+    <string name="prompt_discard">Discard</string>
+    <string name="prompt_system_label">System Instruction</string>
+    <string name="prompt_template_label">Concept Prompt Template</string>
+    <string name="prompt_preview_label">Live Preview</string>
+</resources>

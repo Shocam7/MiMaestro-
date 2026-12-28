@@ -8,7 +8,6 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,13 +18,10 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
-import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.BookmarkAdded
 import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material.icons.rounded.OfflinePin
 import androidx.compose.material.icons.rounded.Refresh
@@ -42,13 +38,19 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.R
 import com.example.data.model.ConceptEntry
 import com.example.data.model.ExplanationState
+import com.example.ui.theme.JetBrainsMonoFontFamily
 import java.text.DateFormat
 import java.util.Date
 
@@ -59,14 +61,18 @@ fun ConceptIdBadge(
 ) {
     Surface(
         modifier = modifier,
-        shape = RoundedCornerShape(6.dp),
-        color = MaterialTheme.colorScheme.surfaceContainerHigh
+        shape = RoundedCornerShape(8.dp),
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
     ) {
         Text(
             text = id,
-            style = MaterialTheme.typography.labelSmall,
+            style = MaterialTheme.typography.labelSmall.copy(
+                fontFamily = JetBrainsMonoFontFamily,
+                fontSize = 10.5.sp
+            ),
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(horizontal = 7.dp, vertical = 3.dp)
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
         )
     }
 }
@@ -76,24 +82,30 @@ fun ExplanationStatusPill(
     state: ExplanationState,
     modifier: Modifier = Modifier
 ) {
+    val reducedMotion = rememberReducedMotion()
+
     when (state) {
         is ExplanationState.Loading, is ExplanationState.Streaming -> {
-            val pulse by rememberInfiniteTransition(label = "stream_pulse").animateFloat(
-                initialValue = 0.5f,
-                targetValue = 1f,
-                animationSpec = infiniteRepeatable(
-                    animation = tween(700, easing = LinearEasing),
-                    repeatMode = RepeatMode.Reverse
-                ),
-                label = "pulse_alpha"
-            )
+            val pulse = if (reducedMotion) {
+                0.85f
+            } else {
+                rememberInfiniteTransition(label = "stream_pulse").animateFloat(
+                    initialValue = 0.45f,
+                    targetValue = 1f,
+                    animationSpec = infiniteRepeatable(
+                        animation = tween(900, easing = LinearEasing),
+                        repeatMode = RepeatMode.Reverse
+                    ),
+                    label = "pulse_alpha"
+                ).value
+            }
             Surface(
                 modifier = modifier,
                 shape = RoundedCornerShape(50),
                 color = MaterialTheme.colorScheme.secondaryContainer
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                    modifier = Modifier.padding(horizontal = 11.dp, vertical = 4.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
@@ -129,7 +141,7 @@ fun ExplanationStatusPill(
                 }
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                    modifier = Modifier.padding(horizontal = 11.dp, vertical = 4.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
@@ -166,53 +178,61 @@ fun ExplanationStatusPill(
 fun ExplanationBodyContent(
     state: ExplanationState,
     onRetry: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    fontScale: Float = 1f,
+    inkColor: Color = MaterialTheme.colorScheme.onSurface
 ) {
     Column(modifier = modifier.fillMaxWidth()) {
         when (state) {
             ExplanationState.Idle, ExplanationState.Loading -> {
+                BreathingInkIndicator(
+                    label = "Preparing a clear explanation…",
+                    modifier = Modifier.padding(bottom = 18.dp)
+                )
                 ExplanationShimmerSkeleton()
             }
 
             is ExplanationState.Streaming -> {
-                MarkdownExplanationText(markdown = state.text)
-                Spacer(modifier = Modifier.height(10.dp))
-                StreamingCursorIndicator()
+                MarkdownExplanationText(
+                    markdown = state.text,
+                    fontScale = fontScale,
+                    inkColor = inkColor
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+                BreathingInkIndicator(label = "Composing…")
             }
 
             is ExplanationState.Ready -> {
-                MarkdownExplanationText(markdown = state.text)
-                Spacer(modifier = Modifier.height(18.dp))
-                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                Spacer(modifier = Modifier.height(10.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    val formattedDate = DateFormat.getDateInstance(DateFormat.MEDIUM)
-                        .format(Date(state.generatedAtMillis))
-                    Text(
-                        text = if (state.fromCache) {
-                            "Cached locally · $formattedDate"
-                        } else {
-                            "Generated & saved · $formattedDate"
-                        },
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
+                MarkdownExplanationText(
+                    markdown = state.text,
+                    fontScale = fontScale,
+                    inkColor = inkColor
+                )
+                Spacer(modifier = Modifier.height(26.dp))
+                HorizontalDivider(color = inkColor.copy(alpha = 0.12f))
+                Spacer(modifier = Modifier.height(12.dp))
+                val formattedDate = DateFormat.getDateInstance(DateFormat.MEDIUM)
+                    .format(Date(state.generatedAtMillis))
+                Text(
+                    text = if (state.fromCache) {
+                        "Kept offline · $formattedDate"
+                    } else {
+                        "Composed & kept · $formattedDate"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = inkColor.copy(alpha = 0.62f)
+                )
             }
 
             is ExplanationState.Error -> {
                 Surface(
-                    shape = RoundedCornerShape(16.dp),
+                    shape = RoundedCornerShape(22.dp),
                     color = MaterialTheme.colorScheme.errorContainer,
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Column(
-                        modifier = Modifier.padding(18.dp),
-                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                        modifier = Modifier.padding(20.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
@@ -237,6 +257,7 @@ fun ExplanationBodyContent(
                         )
                         Button(
                             onClick = onRetry,
+                            shape = RoundedCornerShape(50),
                             colors = ButtonDefaults.buttonColors(
                                 containerColor = MaterialTheme.colorScheme.error,
                                 contentColor = MaterialTheme.colorScheme.onError
@@ -260,32 +281,37 @@ fun ExplanationBodyContent(
 
 @Composable
 private fun ExplanationShimmerSkeleton() {
-    val transition = rememberInfiniteTransition(label = "skeleton")
-    val alpha by transition.animateFloat(
-        initialValue = 0.35f,
-        targetValue = 0.8f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(900, easing = LinearEasing),
-            repeatMode = RepeatMode.Reverse
-        ),
-        label = "skeleton_alpha"
-    )
+    val reducedMotion = rememberReducedMotion()
+    val alpha = if (reducedMotion) {
+        0.55f
+    } else {
+        rememberInfiniteTransition(label = "skeleton").animateFloat(
+            initialValue = 0.28f,
+            targetValue = 0.72f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(1100, easing = LinearEasing),
+                repeatMode = RepeatMode.Reverse
+            ),
+            label = "skeleton_alpha"
+        ).value
+    }
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
             .padding(vertical = 4.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp)
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        SkeletonBar(fraction = 0.55f, heightDp = 18, alpha = alpha)
+        SkeletonBar(fraction = 0.48f, heightDp = 16, alpha = alpha)
         Spacer(modifier = Modifier.height(2.dp))
-        SkeletonBar(fraction = 1f, heightDp = 13, alpha = alpha)
-        SkeletonBar(fraction = 0.94f, heightDp = 13, alpha = alpha)
-        SkeletonBar(fraction = 0.82f, heightDp = 13, alpha = alpha)
-        Spacer(modifier = Modifier.height(6.dp))
-        SkeletonBar(fraction = 0.42f, heightDp = 16, alpha = alpha)
-        SkeletonBar(fraction = 0.96f, heightDp = 13, alpha = alpha)
-        SkeletonBar(fraction = 0.88f, heightDp = 13, alpha = alpha)
-        SkeletonBar(fraction = 0.68f, heightDp = 13, alpha = alpha)
+        SkeletonBar(fraction = 1f, heightDp = 12, alpha = alpha)
+        SkeletonBar(fraction = 0.92f, heightDp = 12, alpha = alpha)
+        SkeletonBar(fraction = 0.78f, heightDp = 12, alpha = alpha)
+        Spacer(modifier = Modifier.height(8.dp))
+        SkeletonBar(fraction = 0.38f, heightDp = 15, alpha = alpha)
+        SkeletonBar(fraction = 0.96f, heightDp = 12, alpha = alpha)
+        SkeletonBar(fraction = 0.86f, heightDp = 12, alpha = alpha)
+        SkeletonBar(fraction = 0.64f, heightDp = 12, alpha = alpha)
     }
 }
 
@@ -299,39 +325,9 @@ private fun SkeletonBar(
         modifier = Modifier
             .fillMaxWidth(fraction)
             .height(heightDp.dp)
-            .clip(RoundedCornerShape(6.dp))
+            .clip(RoundedCornerShape(50))
             .background(MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = alpha))
     )
-}
-
-@Composable
-private fun StreamingCursorIndicator() {
-    val alpha by rememberInfiniteTransition(label = "cursor").animateFloat(
-        initialValue = 0.2f,
-        targetValue = 1f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(480, easing = LinearEasing),
-            repeatMode = RepeatMode.Reverse
-        ),
-        label = "cursor_alpha"
-    )
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(6.dp)
-    ) {
-        Box(
-            modifier = Modifier
-                .size(8.dp)
-                .alpha(alpha)
-                .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.secondary)
-        )
-        Text(
-            text = "Writing…",
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-    }
 }
 
 @Composable
@@ -342,18 +338,22 @@ fun ConceptRowCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val statusDescription = stringResource(
+        if (isCached) R.string.cd_cached_indicator else R.string.cd_uncached_indicator
+    )
+
     Surface(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .clickable(onClick = onClick)
+            .clip(RoundedCornerShape(18.dp))
+            .tactilePress(onClick = onClick)
             .testTag("concept_row_${entry.id}"),
-        shape = RoundedCornerShape(14.dp),
+        shape = RoundedCornerShape(18.dp),
         color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(
             width = 1.dp,
             color = if (isCached) {
-                MaterialTheme.colorScheme.tertiary.copy(alpha = 0.35f)
+                MaterialTheme.colorScheme.secondary.copy(alpha = 0.32f)
             } else {
                 MaterialTheme.colorScheme.outlineVariant
             }
@@ -362,50 +362,28 @@ fun ConceptRowCard(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 14.dp, vertical = 14.dp),
+                .padding(horizontal = 16.dp, vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Box(
-                modifier = Modifier
-                    .size(34.dp)
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(
-                        if (isCached) {
-                            MaterialTheme.colorScheme.tertiaryContainer
-                        } else {
-                            MaterialTheme.colorScheme.surfaceContainerLow
-                        }
-                    ),
-                contentAlignment = Alignment.Center
-            ) {
-                Icon(
-                    imageVector = if (isCached) Icons.Rounded.BookmarkAdded else Icons.Outlined.BookmarkBorder,
-                    contentDescription = stringResource(
-                        if (isCached) R.string.cd_cached_indicator else R.string.cd_uncached_indicator
-                    ),
-                    tint = if (isCached) {
-                        MaterialTheme.colorScheme.onTertiaryContainer
-                    } else {
-                        MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
-                    },
-                    modifier = Modifier.size(18.dp)
-                )
-            }
+            HankoSealIndicator(
+                isSaved = isCached,
+                modifier = Modifier.semantics { contentDescription = statusDescription }
+            )
 
-            Spacer(modifier = Modifier.width(12.dp))
+            Spacer(modifier = Modifier.width(14.dp))
 
             Column(
                 modifier = Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(4.dp)
+                verticalArrangement = Arrangement.spacedBy(5.dp)
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     ConceptIdBadge(id = entry.id)
                     if (showStageAndTopic) {
                         Text(
-                            text = "Stage ${entry.stage.toString().padStart(2, '0')} · ${entry.topic}",
+                            text = "Folio ${entry.stage.toString().padStart(2, '0')} · ${entry.topic}",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             maxLines = 1,
@@ -415,7 +393,9 @@ fun ConceptRowCard(
                 }
                 Text(
                     text = entry.concept,
-                    style = MaterialTheme.typography.bodyLarge,
+                    style = MaterialTheme.typography.bodyLarge.copy(
+                        fontWeight = FontWeight.Medium
+                    ),
                     color = MaterialTheme.colorScheme.onSurface
                 )
             }
@@ -425,7 +405,7 @@ fun ConceptRowCard(
             Icon(
                 imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
                 contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.55f),
                 modifier = Modifier.size(20.dp)
             )
         }

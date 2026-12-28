@@ -5,41 +5,27 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawing
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.AutoStories
-import androidx.compose.material.icons.outlined.MenuBook
-import androidx.compose.material.icons.outlined.Tune
-import androidx.compose.material.icons.rounded.AutoStories
-import androidx.compose.material.icons.rounded.MenuBook
-import androidx.compose.material.icons.rounded.Shuffle
-import androidx.compose.material.icons.rounded.Tune
-import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ui.MaestroTab
 import com.example.ui.MaestroViewModel
 import com.example.ui.components.ConceptReaderScreen
+import com.example.ui.components.FloatingWashiDock
 import com.example.ui.components.RandomConceptPopup
 import com.example.ui.screens.DirectoryScreen
 import com.example.ui.screens.LibraryScreen
@@ -81,106 +67,25 @@ fun MiMaestroApp() {
             onOpenRandom = viewModel::openRandomConceptPopup
         )
     } else {
-        Scaffold(
-            modifier = Modifier.fillMaxSize(),
-            containerColor = MaterialTheme.colorScheme.background,
-            contentWindowInsets = WindowInsets.safeDrawing,
-            floatingActionButton = {
-                if (uiState.totalConcepts > 0 && uiState.selectedTab != MaestroTab.PROMPT) {
-                    FloatingActionButton(
-                        onClick = viewModel::openRandomConceptPopup,
-                        containerColor = MaterialTheme.colorScheme.secondary,
-                        contentColor = MaterialTheme.colorScheme.onSecondary,
-                        modifier = Modifier.testTag("fab_random_concept")
-                    ) {
-                        Icon(
-                            imageVector = Icons.Rounded.Shuffle,
-                            contentDescription = stringResource(R.string.cd_random_concept)
-                        )
-                    }
-                }
-            },
-            bottomBar = {
-                NavigationBar(
-                    containerColor = MaterialTheme.colorScheme.surface,
-                    contentColor = MaterialTheme.colorScheme.onSurface
-                ) {
-                    val dirSelected = uiState.selectedTab == MaestroTab.DIRECTORY
-                    NavigationBarItem(
-                        selected = dirSelected,
-                        onClick = { viewModel.selectTab(MaestroTab.DIRECTORY) },
-                        icon = {
-                            Icon(
-                                imageVector = if (dirSelected) Icons.Rounded.MenuBook else Icons.Outlined.MenuBook,
-                                contentDescription = stringResource(R.string.nav_directory)
-                            )
-                        },
-                        label = { Text(stringResource(R.string.nav_directory)) },
-                        colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
-                            selectedTextColor = MaterialTheme.colorScheme.primary,
-                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
-                        ),
-                        modifier = Modifier.testTag("nav_tab_directory")
-                    )
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background)
+        ) {
+            val activeStage = uiState.selectedStage
 
-                    val libSelected = uiState.selectedTab == MaestroTab.LIBRARY
-                    NavigationBarItem(
-                        selected = libSelected,
-                        onClick = { viewModel.selectTab(MaestroTab.LIBRARY) },
-                        icon = {
-                            Icon(
-                                imageVector = if (libSelected) Icons.Rounded.AutoStories else Icons.Outlined.AutoStories,
-                                contentDescription = stringResource(R.string.nav_saved)
-                            )
-                        },
-                        label = {
-                            Text(
-                                text = if (uiState.totalCached > 0) {
-                                    "${stringResource(R.string.nav_saved)} (${uiState.totalCached})"
-                                } else {
-                                    stringResource(R.string.nav_saved)
-                                }
-                            )
-                        },
-                        colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
-                            selectedTextColor = MaterialTheme.colorScheme.primary,
-                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
-                        ),
-                        modifier = Modifier.testTag("nav_tab_library")
-                    )
-
-                    val promptSelected = uiState.selectedTab == MaestroTab.PROMPT
-                    NavigationBarItem(
-                        selected = promptSelected,
-                        onClick = { viewModel.selectTab(MaestroTab.PROMPT) },
-                        icon = {
-                            Icon(
-                                imageVector = if (promptSelected) Icons.Rounded.Tune else Icons.Outlined.Tune,
-                                contentDescription = stringResource(R.string.nav_prompt)
-                            )
-                        },
-                        label = { Text(stringResource(R.string.nav_prompt)) },
-                        colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
-                            selectedTextColor = MaterialTheme.colorScheme.primary,
-                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
-                        ),
-                        modifier = Modifier.testTag("nav_tab_prompt")
-                    )
-                }
-            }
-        ) { innerPadding ->
+            // Full-bleed calm content canvas beneath the floating dock
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .padding(innerPadding)
+                    .statusBarsPadding()
             ) {
-                val activeStage = uiState.selectedStage
                 AnimatedContent(
                     targetState = Triple(uiState.selectedTab, activeStage?.stage, uiState.isCatalogLoading),
-                    transitionSpec = { fadeIn() togetherWith fadeOut() },
+                    transitionSpec = {
+                        (fadeIn(tween(260)) + scaleIn(initialScale = 0.985f, animationSpec = tween(260)))
+                            .togetherWith(fadeOut(tween(180)))
+                    },
                     label = "main_nav_transition"
                 ) { (tab, _, _) ->
                     when {
@@ -228,6 +133,16 @@ fun MiMaestroApp() {
                     }
                 }
             }
+
+            // Floating Washi Dock pinned cleanly at the bottom
+            FloatingWashiDock(
+                selectedTab = uiState.selectedTab,
+                totalCached = uiState.totalCached,
+                showOracleOrb = uiState.totalConcepts > 0 && uiState.selectedTab != MaestroTab.PROMPT,
+                onSelectTab = viewModel::selectTab,
+                onOpenRandom = viewModel::openRandomConceptPopup,
+                modifier = Modifier.align(Alignment.BottomCenter)
+            )
         }
     }
 
